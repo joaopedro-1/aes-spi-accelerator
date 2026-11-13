@@ -11,16 +11,17 @@ LOGS = docs/reports/logs
 AES_SRCS = $(wildcard rtl/minisoc_aes/*.sv)
 
 TESTS = tb_add_round_key tb_minisoc_aes_subbytes_shiftrows tb_minisoc_aes_round \
-        tb_minisoc_aes_key_exp tb_minisoc_aes_dp
+        tb_minisoc_aes_key_exp tb_minisoc_aes_dp tb_minisoc_spi
 SRCS_tb_add_round_key                  = rtl/minisoc_aes/minisoc_aes_add_round_key.sv
 SRCS_tb_minisoc_aes_subbytes_shiftrows = $(AES_SRCS)
 SRCS_tb_minisoc_aes_round              = $(AES_SRCS)
 SRCS_tb_minisoc_aes_key_exp            = $(AES_SRCS)
 SRCS_tb_minisoc_aes_dp                 = $(AES_SRCS)
+SRCS_tb_minisoc_spi                    = rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv
 
 VCS = vcs -full64 -sverilog -timescale=1ns/1ps
 
-.PHONY: all check-env lint sim semana02 semana03 semana04 clean
+.PHONY: all check-env lint sim semana02 semana03 semana04 semana05 clean
 all: lint sim
 
 check-env:
@@ -33,6 +34,7 @@ sim:  $(TESTS:%=sim-%)
 semana02: lint-tb_minisoc_aes_subbytes_shiftrows sim-tb_minisoc_aes_subbytes_shiftrows
 semana03: lint-tb_minisoc_aes_round sim-tb_minisoc_aes_round
 semana04: lint-tb_minisoc_aes_key_exp sim-tb_minisoc_aes_key_exp lint-tb_minisoc_aes_dp sim-tb_minisoc_aes_dp
+semana05: lint-tb_minisoc_spi sim-tb_minisoc_spi
 
 lint-%: check-env
 > @test -n "$(SRCS_$*)" || { echo "ERRO: nenhum RTL mapeado para $*"; exit 1; }
