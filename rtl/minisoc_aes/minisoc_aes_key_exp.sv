@@ -17,13 +17,14 @@ module minisoc_aes_key_exp (
   endfunction
 
   logic [127:0] rk_q [11];
-  logic [3:0]   cnt_q;    // ultima chave calculada
+  logic [127:0] last_q;   // ultima chave calculada (entrada da proxima)
+  logic [3:0]   cnt_q;    // indice da ultima chave calculada
   logic [7:0]   rcon_q;
   logic         busy_q, ready_q;
 
   logic [31:0] w0, w1, w2, w3, rot, sub, temp, n0, n1, n2, n3;
 
-  assign {w0, w1, w2, w3} = rk_q[cnt_q];
+  assign {w0, w1, w2, w3} = last_q;
   assign rot = {w3[23:0], w3[31:24]};
 
   // SubWord
@@ -61,13 +62,26 @@ module minisoc_aes_key_exp (
     end
   end
 
-  // chaves nao precisam de reset, ready_o indica quando valem
+  // Chaves nao precisam de reset, ready_o indica quando valem.
+  // Indices sempre constantes (0..10): nada de rk_q[cnt_q], que o Formality acusa
+  // como acesso fora do array (cnt_q tem 4 bits, o array tem 11 posicoes).
   always_ff @(posedge clk) begin
-    if (start_i)     rk_q[0]            <= key_i;
-    else if (busy_q) rk_q[cnt_q + 4'd1] <= {n0, n1, n2, n3};
+    if (start_i)     last_q <= key_i;
+    else if (busy_q) last_q <= {n0, n1, n2, n3};
   end
 
-  assign rk_o    = (rnd_i <= 4'd10) ? rk_q[rnd_i] : '0;
+  always_ff @(posedge clk) begin
+    if (start_i) rk_q[0] <= key_i;
+    for (int i = 1; i < 11; i++)
+      if (!start_i && busy_q && cnt_q == 4'(i - 1)) rk_q[i] <= {n0, n1, n2, n3};
+  end
+
+  always_comb begin
+    rk_o = '0;
+    for (int i = 0; i < 11; i++)
+      if (rnd_i == 4'(i)) rk_o = rk_q[i];
+  end
+
   assign ready_o = ready_q;
 
 endmodule

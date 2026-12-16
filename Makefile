@@ -50,12 +50,14 @@ syn:
 > @command -v dc_shell >/dev/null || { echo "ERRO: dc_shell nao encontrado"; exit 1; }
 > @mkdir -p syn/reports syn/results syn/logs
 > dc_shell -f syn/run_dc.tcl | tee syn/logs/dc.log
+> @! grep -q '^Error' syn/logs/dc.log || { echo "ERRO: dc_shell reportou Error (veja syn/logs/dc.log)"; exit 1; }
 
 fm:
 > @command -v fm_shell >/dev/null || { echo "ERRO: fm_shell nao encontrado"; exit 1; }
 > @test -f syn/results/minisoc_top_netlist.v || { echo "ERRO: rode make syn antes"; exit 1; }
 > @mkdir -p formal/reports formal/logs
 > fm_shell -f formal/run_fm.tcl | tee formal/logs/fm.log
+> @grep -q 'FORMALITY: SUCCEEDED' formal/logs/fm.log || { echo "ERRO: Formality falhou (veja formal/logs/fm.log)"; exit 1; }
 
 lint-%: check-env
 > @test -n "$(SRCS_$*)" || { echo "ERRO: nenhum RTL mapeado para $*"; exit 1; }

@@ -31,4 +31,4 @@ report_svf_operation -status rejected > formal/reports/svf_rejected.rpt
 report_black_boxes                > formal/reports/black_boxes.rpt
 
 puts "=== FORMALITY: [expr {$ok ? {SUCCEEDED} : {FAILED}}] ==="
-exit
+exit [expr {$ok ? 0 : 1}]
