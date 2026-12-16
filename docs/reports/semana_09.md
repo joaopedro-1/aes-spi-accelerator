@@ -16,20 +16,29 @@
    então o Formality confere tudo o que entra nelas.
 6. `match`, `verify`, relatórios de pontos não pareados, falhos, abortados e operações do SVF rejeitadas.
 
-## Resultados
+## Resultados (16/12, Formality X-2025.06-SP3)
 
-Preencher com `formal/reports/status.rpt`:
+**Verification SUCCEEDED**: o netlist do DC é equivalente ao RTL.
 
 | Item | Valor |
 |---|---|
-| Resultado do verify | |
-| Pontos de comparação (passing / failing / aborted / unverified) | |
-| Não pareados (ref / impl) | |
-| Operações SVF rejeitadas | |
+| Pontos de comparação que passaram | 2.930 |
+| Falhos / abortados / não verificados | 0 / 0 / 0 |
+| Flip-flops (DFF) | 2.803 |
+| Pinos de caixa-preta (BBPin) | 94 |
+| Portas de saída | 33 |
+| Não pareados | 0 |
+| Operações SVF rejeitadas | 0 |
 
-## O que pode aparecer
+Os 94 pinos de caixa-preta são as entradas do PLL e da memória: o Formality provou que tudo o que chega nelas
+(endereço, dado, write-enable, enable e divisor do PLL) é igual nos dois lados.
 
-- Registradores sem reset (estado do AES, chaves) não atrapalham: o Formality compara a função, não o valor inicial.
-- FFs que o DC apagou por serem constantes ou sem carga aparecem como não pareados, sem falha.
-- Se tiver ponto abortado no datapath (S-box e MixColumns são XOR pesados), dá para rodar hierárquico ou
-  aumentar o esforço (`set_app_var verification_effort_level high`).
+## Problema encontrado e corrigido
+
+Na primeira rodada o `set_top` falhou com `FMR_ELAB-147`: o `minisoc_aes_key_exp` lia `rk_q[cnt_q]`, com
+`cnt_q` de 4 bits (0..15) num array de 11 posições. Na simulação isso nunca acontece (o contador para em 9), mas o
+Formality não aceita a ambiguidade, porque o valor fora do array não é definido e o RTL e o netlist poderiam
+diferir. Correção no RTL: a última chave calculada fica num registrador próprio (`last_q`) e o array só é
+acessado com índices constantes. Os testbenches das semanas 4 a 7 continuaram passando.
+
+O `make fm` também passou a sair com erro quando o Formality falha (antes imprimia `TUDO OK` de qualquer jeito).
