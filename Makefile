@@ -1,5 +1,6 @@
 # Fluxo minimo: lint + compilacao + simulacao (VCS)
 # Uso: source /Tools/synopsys-scripts/snps.sh && make
+#      make tudo   roda tudo: lint + simulacao (VCS) de todos os TBs, sintese (DC) e Formality
 #      make sim-<testbench>   roda so um testbench (ex.: make sim-tb_minisoc_aes_subbytes_shiftrows)
 SHELL         := /bin/bash
 .SHELLFLAGS   := -o pipefail -c
@@ -24,11 +25,14 @@ SRCS_tb_minisoc_top                    = $(AES_SRCS) rtl/minisoc_mem/minisoc_mem
 
 VCS = vcs -full64 -sverilog -timescale=1ns/1ps
 
-.PHONY: all check-env lint sim semana02 semana03 semana04 semana05 semana06 semana07 syn fm clean
+.PHONY: tudo all check-env lint sim semana02 semana03 semana04 semana05 semana06 semana07 syn fm clean
 all: lint sim
 
 check-env:
 > @command -v vcs >/dev/null || { echo "ERRO: rode 'source /Tools/synopsys-scripts/snps.sh'"; exit 1; }
+
+tudo: all syn fm
+> @echo ">> TUDO OK: simulacao, sintese e Formality"
 
 lint: $(TESTS:%=lint-%)
 sim:  $(TESTS:%=sim-%)
