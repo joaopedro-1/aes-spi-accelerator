@@ -16,4 +16,8 @@ work/
 command.log
 simv_*
 lint_simv*
-*.daidir/
+*.daidir/WORK/
+FM_WORK*/
+fm_shell_command*.log
+formality*.log
+syn/results/*.ddc

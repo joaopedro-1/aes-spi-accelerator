@@ -11,17 +11,20 @@ LOGS = docs/reports/logs
 AES_SRCS = $(wildcard rtl/minisoc_aes/*.sv)
 
 TESTS = tb_add_round_key tb_minisoc_aes_subbytes_shiftrows tb_minisoc_aes_round \
-        tb_minisoc_aes_key_exp tb_minisoc_aes_dp tb_minisoc_spi
+        tb_minisoc_aes_key_exp tb_minisoc_aes_dp tb_minisoc_spi tb_minisoc_aes_top tb_minisoc_top
 SRCS_tb_add_round_key                  = rtl/minisoc_aes/minisoc_aes_add_round_key.sv
 SRCS_tb_minisoc_aes_subbytes_shiftrows = $(AES_SRCS)
 SRCS_tb_minisoc_aes_round              = $(AES_SRCS)
 SRCS_tb_minisoc_aes_key_exp            = $(AES_SRCS)
 SRCS_tb_minisoc_aes_dp                 = $(AES_SRCS)
 SRCS_tb_minisoc_spi                    = rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv
+SRCS_tb_minisoc_aes_top                = $(AES_SRCS) rtl/minisoc_mem/minisoc_memory.sv
+SRCS_tb_minisoc_top                    = $(AES_SRCS) rtl/minisoc_mem/minisoc_memory.sv \
+                                         rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv rtl/minisoc_top.sv
 
 VCS = vcs -full64 -sverilog -timescale=1ns/1ps
 
-.PHONY: all check-env lint sim semana02 semana03 semana04 semana05 clean
+.PHONY: all check-env lint sim semana02 semana03 semana04 semana05 semana06 semana07 syn fm clean
 all: lint sim
 
 check-env:
@@ -35,6 +38,20 @@ semana02: lint-tb_minisoc_aes_subbytes_shiftrows sim-tb_minisoc_aes_subbytes_shi
 semana03: lint-tb_minisoc_aes_round sim-tb_minisoc_aes_round
 semana04: lint-tb_minisoc_aes_key_exp sim-tb_minisoc_aes_key_exp lint-tb_minisoc_aes_dp sim-tb_minisoc_aes_dp
 semana05: lint-tb_minisoc_spi sim-tb_minisoc_spi
+semana06: lint-tb_minisoc_aes_top sim-tb_minisoc_aes_top
+semana07: lint-tb_minisoc_top sim-tb_minisoc_top
+
+# semana 8: sintese (Design Compiler), semana 9: equivalencia RTL x netlist (Formality)
+syn:
+> @command -v dc_shell >/dev/null || { echo "ERRO: dc_shell nao encontrado"; exit 1; }
+> @mkdir -p syn/reports syn/results syn/logs
+> dc_shell -f syn/run_dc.tcl | tee syn/logs/dc.log
+
+fm:
+> @command -v fm_shell >/dev/null || { echo "ERRO: fm_shell nao encontrado"; exit 1; }
+> @test -f syn/results/minisoc_top_netlist.v || { echo "ERRO: rode make syn antes"; exit 1; }
+> @mkdir -p formal/reports formal/logs
+> fm_shell -f formal/run_fm.tcl | tee formal/logs/fm.log
 
 lint-%: check-env
 > @test -n "$(SRCS_$*)" || { echo "ERRO: nenhum RTL mapeado para $*"; exit 1; }
@@ -49,4 +66,4 @@ sim-%: check-env
 > @grep -q "TEST PASSED" $(LOGS)/$*_sim.log
 
 clean:
-> rm -rf simv* lint_simv* csrc ucli.key *.vpd *.fsdb
+> rm -rf simv* lint_simv* csrc ucli.key *.vpd *.fsdb WORK FM_WORK* fm_shell_command*.log formality*.log command.log default.svf
