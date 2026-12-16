@@ -1,0 +1,111 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'minisoc_top' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : qor
+Design : minisoc_top
+Version: X-2025.06-SP2
+Date   : Wed Dec 16 14:35:27 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               5.00
+  Critical Path Length:          1.49
+  Critical Path Slack:          -1.07
+  Critical Path Clk Period:      0.50
+  Total Negative Slack:        -96.75
+  No. of Violating Paths:      394.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'spi_sclk'
+  -----------------------------------
+  Levels of Logic:               0.00
+  Critical Path Length:          0.09
+  Critical Path Slack:           7.86
+  Critical Path Clk Period:     40.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'sys_clk'
+  -----------------------------------
+  Levels of Logic:              25.00
+  Critical Path Length:          3.90
+  Critical Path Slack:           0.02
+  Critical Path Clk Period:      4.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         47
+  Hierarchical Port Count:       3852
+  Leaf Cell Count:              28937
+  Buf/Inv Cell Count:            3419
+  Buf Cell Count:                 479
+  Inv Cell Count:                2940
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     26134
+  Sequential Cell Count:         2803
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    57238.820134
+  Noncombinational Area: 18830.037799
+  Buf/Inv Area:           4771.045369
+  Total Buffer Area:           997.77
+  Total Inverter Area:        3773.28
+  Macro/Black Box Area:      0.000000
+  Net Area:              30355.330722
+  -----------------------------------
+  Cell Area:             76068.857933
+  Design Area:          106424.188656
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         29930
+  Nets With Violations:             1
+  Max Trans Violations:             0
+  Max Cap Violations:               1
+  -----------------------------------
+
+
+  Hostname: srv-microeletronica3
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    1.35
+  Logic Optimization:                  6.05
+  Mapping Optimization:               23.39
+  -----------------------------------------
+  Overall Compile Time:              103.67
+  Overall Compile Wall Clock Time:   105.47
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 1.07  TNS: 96.75  Number of Violating Paths: 394
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

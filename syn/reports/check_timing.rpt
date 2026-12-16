@@ -1,0 +1,120 @@
+Information: Changed wire load model for 'minisoc_aes_mix_columns' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_mix_columns' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_sub_bytes' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_inv_shift_rows' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_mix_columns' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_shift_rows' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sub_bytes' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_dp' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_sbox' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_key_exp' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_aes_top' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'minisoc_spi' from '(none)' to 'ForQA'. (OPT-170)
+Module: DW01_cmp2_width6, Ports: 16, Input: 14, Output: 2, Inout: 0
+Module: DW01_cmp2_width6, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_inc_width6, Ports: 12, Input: 6, Output: 6, Inout: 0
+Module: DW01_inc_width6, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_sub_width6, Ports: 20, Input: 13, Output: 7, Inout: 0
+Module: DW01_sub_width6, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_sub_width6, Ports: 20, Input: 13, Output: 7, Inout: 0
+Module: DW01_sub_width6, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_cmp2_width32, Ports: 68, Input: 66, Output: 2, Inout: 0
+Module: DW01_cmp2_width32, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_cmp2_width3, Ports: 10, Input: 8, Output: 2, Inout: 0
+Module: DW01_cmp2_width3, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_inc_width3, Ports: 6, Input: 3, Output: 3, Inout: 0
+Module: DW01_inc_width3, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_inc_width9, Ports: 18, Input: 9, Output: 9, Inout: 0
+Module: DW01_inc_width9, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_cmp6_width9, Ports: 25, Input: 19, Output: 6, Inout: 0
+Module: DW01_cmp6_width9, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_inc_width64, Ports: 128, Input: 64, Output: 64, Inout: 0
+Module: DW01_inc_width64, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_inc_width4, Ports: 8, Input: 4, Output: 4, Inout: 0
+Module: DW01_inc_width4, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_sub_width4, Ports: 14, Input: 9, Output: 5, Inout: 0
+Module: DW01_sub_width4, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_sub_width4, Ports: 14, Input: 9, Output: 5, Inout: 0
+Module: DW01_sub_width4, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Changed wire load model for 'DW01_inc_width64' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_64_1_64' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_9_1_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_9_1_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_3_1_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_3_1_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp6_width9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*EQ_UNS_OP_9_9_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp2_width3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*LEQ_UNS_OP_3_3_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp2_width32' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*LEQ_UNS_OP_32_9_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_sub_width4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*SUB_UNS_OP_4_4_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_4_1_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_4_1_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_sub_width6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*SUB_UNS_OP_6_6_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_6_1_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp2_width6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*LT_UNS_OP_6_6_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp2_width6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*LT_UNS_OP_6_6_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Updating design information... (UID-85)
+Warning: Design 'minisoc_top' contains 4 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+
+Information: Checking partial_input_delay...
+1

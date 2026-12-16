@@ -1,0 +1,14 @@
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 16 14:26 2026
+PLL /1: locked depois de 3 leituras, periodo 0.500 ns
+PLL /2: locked depois de 3 leituras, periodo 1.000 ns
+PLL /4: locked depois de 2 leituras, periodo 2.000 ns
+PLL /8: locked depois de 2 leituras, periodo 4.000 ns
+TEST PASSED
+$finish called from file "tb/tb_minisoc_spi.sv", line 194.
+$finish at simulation time            282894250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 282894250 ps
+CPU Time:      0.510 seconds;       Data structure size:   0.0Mb
+Wed Dec 16 14:26:39 2026

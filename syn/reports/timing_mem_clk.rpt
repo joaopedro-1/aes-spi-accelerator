@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -group mem_clk
+        -max_paths 1
+Design : minisoc_top
+Version: X-2025.06-SP2
+Date   : Wed Dec 16 14:35:28 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+No paths.
+
+1

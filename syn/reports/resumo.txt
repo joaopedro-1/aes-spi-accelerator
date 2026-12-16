@@ -1,0 +1,3 @@
+sys_clk_period_ns=4.0 lib=saed32rvt_tt1p05v25c.db
+flip_flops=2803
+latches=0

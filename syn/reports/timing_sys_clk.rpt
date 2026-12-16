@@ -1,0 +1,77 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -group sys_clk
+        -max_paths 1
+Design : minisoc_top
+Version: X-2025.06-SP2
+Date   : Wed Dec 16 14:35:28 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_aes/ctr_q_reg_8_
+              (rising edge-triggered flip-flop clocked by sys_clk)
+  Endpoint: u_aes/ctr_q_reg_60_
+            (rising edge-triggered flip-flop clocked by sys_clk)
+  Path Group: sys_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  minisoc_top        140000                saed32rvt_tt1p05v25c
+  minisoc_aes_top    70000                 saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sys_clk (rise edge)                0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_aes/ctr_q_reg_8_/CLK (DFFX1_RVT)       0.00 #     0.00 r
+  u_aes/ctr_q_reg_8_/Q (DFFX1_RVT)         0.08       0.08 r
+  u_aes/U235/Y (AND2X1_RVT)                0.14       0.22 r
+  u_aes/U233/Y (NAND2X0_RVT)               0.13       0.35 f
+  u_aes/U74/Y (OR3X1_RVT)                  0.19       0.53 f
+  u_aes/U182/Y (NOR4X1_RVT)                0.23       0.76 r
+  u_aes/U247/Y (AND3X1_RVT)                0.12       0.88 r
+  u_aes/U246/Y (AND3X1_RVT)                0.12       1.01 r
+  u_aes/U245/Y (AND3X1_RVT)                0.12       1.13 r
+  u_aes/U329/Y (AND3X1_RVT)                0.13       1.26 r
+  u_aes/U248/Y (AND3X1_RVT)                0.15       1.41 r
+  u_aes/U250/Y (AND3X1_RVT)                0.12       1.54 r
+  u_aes/U249/Y (AND3X1_RVT)                0.13       1.67 r
+  u_aes/U252/Y (AND3X1_RVT)                0.17       1.83 r
+  u_aes/U251/Y (AND3X1_RVT)                0.13       1.96 r
+  u_aes/U254/Y (AND3X1_RVT)                0.14       2.10 r
+  u_aes/U253/Y (AND3X1_RVT)                0.13       2.23 r
+  u_aes/U243/Y (AND3X1_RVT)                0.15       2.38 r
+  u_aes/U255/Y (AND3X1_RVT)                0.12       2.51 r
+  u_aes/U256/Y (AND3X1_RVT)                0.13       2.64 r
+  u_aes/U197/Y (AND3X1_RVT)                0.17       2.81 r
+  u_aes/U195/Y (AND2X1_RVT)                0.15       2.96 r
+  u_aes/U194/Y (AND2X1_RVT)                0.18       3.14 r
+  u_aes/U217/Y (AND3X1_RVT)                0.18       3.32 r
+  u_aes/U230/Y (AO22X1_RVT)                0.18       3.50 r
+  u_aes/U176/Y (AO21X1_RVT)                0.16       3.67 r
+  u_aes/U338/Y (NAND3X0_RVT)               0.13       3.79 f
+  u_aes/ctr_q_reg_60_/D (DFFX1_RVT)        0.10       3.90 f
+  data arrival time                                   3.90
+
+  clock sys_clk (rise edge)                4.00       4.00
+  clock network delay (ideal)              0.00       4.00
+  clock uncertainty                       -0.05       3.95
+  u_aes/ctr_q_reg_60_/CLK (DFFX1_RVT)      0.00       3.95 r
+  library setup time                      -0.03       3.92
+  data required time                                  3.92
+  -----------------------------------------------------------
+  data required time                                  3.92
+  data arrival time                                  -3.90
+  -----------------------------------------------------------
+  slack (MET)                                         0.02
+
+
+1

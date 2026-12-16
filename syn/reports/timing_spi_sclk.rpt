@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -group spi_sclk
+        -max_paths 1
+Design : minisoc_top
+Version: X-2025.06-SP2
+Date   : Wed Dec 16 14:35:28 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_spi/miso_q_reg
+              (falling edge-triggered flip-flop clocked by spi_sclk)
+  Endpoint: spi_miso (output port clocked by spi_sclk)
+  Path Group: spi_sclk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  minisoc_top        140000                saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock spi_sclk (fall edge)              20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  u_spi/miso_q_reg/CLK (DFFNARX1_RVT)      0.00      20.00 f
+  u_spi/miso_q_reg/Q (DFFNARX1_RVT)        0.09      20.09 f
+  u_spi/spi_miso (minisoc_spi)             0.00      20.09 f
+  spi_miso (out)                           0.00      20.09 f
+  data arrival time                                  20.09
+
+  clock spi_sclk (rise edge)              40.00      40.00
+  clock network delay (ideal)              0.00      40.00
+  clock uncertainty                       -0.05      39.95
+  output external delay                  -12.00      27.95
+  data required time                                 27.95
+  -----------------------------------------------------------
+  data required time                                 27.95
+  data arrival time                                 -20.09
+  -----------------------------------------------------------
+  slack (MET)                                         7.86
+
+
+1

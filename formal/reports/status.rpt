@@ -1,0 +1,23 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/minisoc_top
+Implementation : i:/WORK/minisoc_top
+Version        : X-2025.06-SP3
+Date           : Wed Dec 16 14:36:11 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/minisoc_top
+ Implementation design: i:/WORK/minisoc_top
+ 2930 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)          94       0       0       0      33    2803       0    2930
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
