@@ -1,5 +1,6 @@
 `timescale 1ns/1ps
 // TB semana 6: minisoc_aes_top + minisoc_memory, um clock so.
+// - memoria carregada pelo porto externo e lida por hierarquia
 // - os 6 modos com os vetores do NIST SP 800-38A (F.1 a F.5, chave 2b7e1516...),
 //   cifra e depois decifra in-place voltando ao texto claro. PCBC nao tem vetor
 //   oficial: esperado gerado com a lib cryptography do Python (CBC com ch = p ^ c).
@@ -20,6 +21,9 @@ module tb_minisoc_aes_top;
   logic [8:0]   blocks_done;
   logic [9:0]   addr;
   logic [31:0]  wdata, rdata, unused_o;
+  logic         sel_aes = 1, ext_we = 0;   // memoria e carregada pelo porto externo
+  logic [9:0]   ext_addr = '0;
+  logic [31:0]  ext_data = '0;
   int errors = 0;
 
   minisoc_aes_top dut (
@@ -30,8 +34,8 @@ module tb_minisoc_aes_top;
   );
 
   minisoc_memory u_mem (
-    .sel_aes_i(1'b1),
-    .mem_clk(1'b0), .mem_wr_en_i(1'b0), .mem_addr_i('0), .mem_data_i('0), .mem_data_o(unused_o),
+    .sel_aes_i(sel_aes),
+    .mem_clk(clk), .mem_wr_en_i(ext_we), .mem_addr_i(ext_addr), .mem_data_i(ext_data), .mem_data_o(unused_o),
     .aes_clk(clk), .aes_wr_en_i(we), .aes_addr_i(addr), .aes_data_i(wdata), .aes_data_o(rdata)
   );
 
@@ -54,8 +58,14 @@ module tb_minisoc_aes_top;
       128'h5ae4df3edbd5d35e5b4f09020db03eab, 128'h1e031dda2fbe03d1792170a0f3009cee}};
   string NAME [6] = '{"ECB", "CBC", "PCBC", "CFB", "OFB", "CTR"};
 
+  // escreve pelo porto externo (o array so pode ser escrito pelo always_ff da memoria)
   task automatic put(int b, logic [127:0] v);
-    for (int w = 0; w < 4; w++) u_mem.mem_q[4*b + w] = v[127 - 32*w -: 32];
+    @(negedge clk) sel_aes = 0;
+    for (int w = 0; w < 4; w++) begin
+      ext_we = 1; ext_addr = 10'(4*b + w); ext_data = v[127 - 32*w -: 32];
+      @(negedge clk);
+    end
+    ext_we = 0; sel_aes = 1;
   endtask
 
   function automatic logic [127:0] get(int b);
