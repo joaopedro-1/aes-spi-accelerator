@@ -42,3 +42,20 @@ diferir. Correção no RTL: a última chave calculada fica num registrador próp
 acessado com índices constantes. Os testbenches das semanas 4 a 7 continuaram passando.
 
 O `make fm` também passou a sair com erro quando o Formality falha (antes imprimia `TUDO OK` de qualquer jeito).
+
+## Exercício de diagnóstico
+
+`make fm-diag` (depois do `make syn`) repete o fluxo com um erro de propósito no RTL de referência: uma cópia do
+`minisoc_aes_top` em `formal/diag/` em que o contador do CTR soma 2 em vez de 1. O netlist continua o da
+síntese correta. Script `formal/run_fm_diag.tcl`, relatórios em `formal/reports/diag/`.
+
+Esperado: `Verification FAILED`, com os flip-flops `u_aes/ctr_q_reg[*]` como pontos falhos (o bit 0 deixa de
+mudar e os outros recebem outra soma). O `analyze_points -failing` aponta a lógica do incremento como causa.
+
+Resultado: preencher com `formal/reports/diag/status.rpt` e `failing.rpt`:
+
+| Item | Valor |
+|---|---|
+| Resultado | |
+| Pontos falhos | |
+| Quais registradores | |

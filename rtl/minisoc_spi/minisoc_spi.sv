@@ -118,7 +118,9 @@ module minisoc_spi #(
       sys_ctrl_q   <= '0;
     end else begin
       start_q <= 1'b0;
-      if (frame_vld && !rwb) begin
+      // com o AES ocupado a configuracao (0x00-0x0B) fica travada: o AES captura no START
+      // e esses registradores cruzam para o sys_clk sem sincronizador
+      if (frame_vld && !rwb && !(aes_busy_i && addr <= AES_CONTROL)) begin
         case (addr)
           6'h00, 6'h01, 6'h02, 6'h03: key_q[addr[1:0]] <= wdata;
           6'h04, 6'h05, 6'h06, 6'h07: iv_q[addr[1:0]]  <= wdata;

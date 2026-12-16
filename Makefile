@@ -25,7 +25,7 @@ SRCS_tb_minisoc_top                    = $(AES_SRCS) rtl/minisoc_mem/minisoc_mem
 
 VCS = vcs -full64 -sverilog -timescale=1ns/1ps
 
-.PHONY: tudo all check-env lint sim semana02 semana03 semana04 semana05 semana06 semana07 syn fm clean
+.PHONY: vectors fm-diag tudo all check-env lint sim semana02 semana03 semana04 semana05 semana06 semana07 syn fm clean
 all: lint sim
 
 check-env:
@@ -70,6 +70,19 @@ sim-%: check-env
 > $(VCS) -top $* $(SRCS_$*) tb/$*.sv -o simv_$* | tee $(LOGS)/$*_compile.log
 > ./simv_$* -no_save | tee $(LOGS)/$*_sim.log
 > @grep -q "TEST PASSED" $(LOGS)/$*_sim.log
+
+# modelo de referencia em Python: gera tb/vectors/aes_top.hex (ja versionado)
+vectors:
+> python3 tb/ref/aes_ref.py
+
+# semana 9, exercicio de diagnostico: injeta um erro no RTL (CTR soma 2) e roda o Formality
+fm-diag:
+> @test -f syn/results/minisoc_top_netlist.v || { echo "ERRO: rode make syn antes"; exit 1; }
+> @mkdir -p formal/diag formal/reports/diag formal/logs
+> sed "s/ctr_q <= ctr_q + 64'd1;/ctr_q <= ctr_q + 64'd2;   \/\/ ERRO DE PROPOSITO (fm-diag)/" \
+>   rtl/minisoc_aes/minisoc_aes_top.sv > formal/diag/minisoc_aes_top.sv
+> @grep -q "ERRO DE PROPOSITO" formal/diag/minisoc_aes_top.sv || { echo "ERRO: sed nao achou a linha do contador"; exit 1; }
+> fm_shell -f formal/run_fm_diag.tcl | tee formal/logs/fm_diag.log
 
 clean:
 > rm -rf simv* lint_simv* csrc ucli.key *.vpd *.fsdb WORK FM_WORK* fm_shell_command*.log formality*.log command.log default.svf

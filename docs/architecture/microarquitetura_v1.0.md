@@ -139,3 +139,19 @@ so os registradores de controle tem reset. State e chaves nao tem, quem diz se o
 
 Pendente: conferir no Block Guide quantos ciclos esperar depois do locked e os nomes dos campos do
 SYSTEM_CONTROL/SYSTEM_STATUS.
+
+## 9. O que mudou na implementacao (RTL v1.0, 16/12)
+
+Este documento e o da semana 3. O RTL final ficou assim onde ele diverge:
+
+| Item | Documento (semana 3) | RTL v1.0 | Por que |
+|---|---|---|---|
+| FSM | IDLE, CHECK, ERROR, KEY_EXP, READ, RUN, WRITE, DONE | IDLE, KEY, READ, CRYPT, WRITE | CHECK/ERROR/DONE viraram so atribuicoes de status no IDLE e no fim do WRITE |
+| Ciclos por bloco | ~19 | 21 (5 leitura, 12 AES, 4 escrita) | leitura sincrona da memoria tem 1 ciclo de latencia; o dp leva 11 ciclos + 1 de done |
+| Modos | ECB, CBC, CTR | os 6 | PCBC/CFB/OFB sao so muxes em volta do mesmo dp |
+| Reset do sys_clk | 2 FFs | 4 FFs | mais folga depois do lock (secao 4.2 pede "ciclos suficientes") |
+| locked do PLL | 2 FFs | direto | o PLL mock ja roda no clk, nao ha travessia |
+| BLOCKS_DONE | nao previsto | Gray + 2 FFs | contador de 9 bits cruzando sys_clk -> clk |
+| key_exp | le `rk_q[cnt_q]` | ultima chave em `last_q` | o Formality nao aceita indice que pode sair do array (FMR_ELAB-147) |
+
+Escrita na configuracao com BUSY = 1 continua ignorada (0x00 a 0x0B), como previsto na secao 7.

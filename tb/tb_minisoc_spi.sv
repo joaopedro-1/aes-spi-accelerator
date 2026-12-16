@@ -2,6 +2,7 @@
 // TB semana 5: minisoc_spi + minisoc_pll_mock.
 // - escreve e le todos os registradores R/W pelo SPI (e confere as saidas cfg_*)
 // - escrita em registrador R nao muda nada, endereco livre le 0
+// - com BUSY = 1 a configuracao (0x00-0x0B) nao muda
 // - START gera 1 pulso e le 0
 // - passos 8 e 9 do Block Guide: PLL_DIV_SEL + PLL_ENABLE e polling ate PLL_LOCKED,
 //   nos 4 divisores, medindo o periodo do sys_clk
@@ -164,6 +165,14 @@ module tb_minisoc_spi;
     check_reg(6'h0C, {20'b0, 9'h1A5, 1'b1, 1'b0, 1'b1});
     check_reg(6'h0D, 32'h0001_0000);
     check_reg(6'h0F, 32'h0);
+    // com BUSY a configuracao fica travada (KEY0..AES_CONTROL), SYSTEM_CONTROL nao
+    starts = 0;
+    spi_write(6'h00, ~wr_val[0]);
+    spi_write(6'h0A, ~wr_val[10]);
+    spi_write(6'h0B, 32'h0000_0001);
+    check_reg(6'h00, wr_val[0]);
+    check_reg(6'h0A, wr_val[10]);
+    check("START com BUSY", 128'(starts), 128'd0);
     busy = 0; err = 0; done = 1; blocks_done = 9'h100;
     check_reg(6'h0C, {20'b0, 9'h100, 1'b0, 1'b1, 1'b0});
 

@@ -21,10 +21,11 @@
 |---|---|---|
 | frame SPI | spi_sclk → clk | toggle + 2 FFs (semana 5) |
 | START | clk → sys_clk | toggle + 2 FFs + XOR (pulso de 1 ciclo) |
-| KEY, IV, COUNTER, MODE... | clk → sys_clk | quase-estáticos: o AES captura no START e o software não muda com BUSY |
+| KEY, IV, COUNTER, MODE... | clk → sys_clk | quase-estáticos: o AES captura no START e o banco ignora escrita em 0x00-0x0B com BUSY = 1 |
 | BUSY, DONE, ERROR | sys_clk → clk | 2 FFs (são níveis, DONE é sticky) |
 | BLOCKS_DONE (9 bits) | sys_clk → clk | Gray registrado no sys_clk, 2 FFs, volta para binário no clk |
 | MEM_SEL_AES | clk → memória | quase-estático: só muda com tudo parado (seção 7.2) |
+| dados da memória | mem_clk ↔ sys_clk | sem travessia direta: um porto só, com um dono por vez. O que um lado escreve, o outro só lê depois da troca de MEM_SEL_AES, com os dois clocks parados naquele porto |
 
 O contador só anda de 1 em 1, então só um bit muda por vez em Gray. A única exceção é a volta para 0 no START
 (dois bits podem mudar juntos); nessa hora o software está esperando DONE, então uma leitura errada de

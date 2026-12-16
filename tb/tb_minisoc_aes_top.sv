@@ -4,6 +4,8 @@
 // - os 6 modos com os vetores do NIST SP 800-38A (F.1 a F.5, chave 2b7e1516...),
 //   cifra e depois decifra in-place voltando ao texto claro. PCBC nao tem vetor
 //   oficial: esperado gerado com a lib cryptography do Python (CBC com ch = p ^ c).
+// - vetores do modelo de referencia (tb/ref/aes_ref.py -> tb/vectors/aes_top.hex):
+//   1, 2 e 256 blocos em cada um dos 6 modos, cifra e decifra (36 casos)
 // - 256 blocos aleatorios em ECB e CBC: cifra + decifra tem que voltar ao original
 // - ERROR: NUM_BLOCKS = 0 e 257, MODE = 6 e 7
 // - DONE sticky ate o proximo START, START com BUSY ignorado
@@ -86,9 +88,13 @@ module tb_minisoc_aes_top;
     while (!done) @(negedge clk);
   endtask
 
+  logic [127:0] vec [8192];
+
   initial begin
     logic [127:0] orig [256];
     int t0, cyc;
+    string vfile;
+    int p, ncase, n;
 
     key = K; iv = IV;
     counter = '0;
@@ -111,6 +117,29 @@ module tb_minisoc_aes_top;
       run(m[2:0], 1'b1, 4);
       for (int b = 0; b < 4; b++) check($sformatf("%s decifra bloco %0d", NAME[m], b), get(b), PT[b]);
       $display("%-4s ok (4 blocos em %0d ciclos)", NAME[m], cyc);
+    end
+
+    // vetores do modelo de referencia em Python
+    begin
+      p = 0; ncase = 0;
+      if (!$value$plusargs("VEC=%s", vfile)) vfile = "tb/vectors/aes_top.hex";
+      $readmemh(vfile, vec);
+      while (vec[p][111:96] != 0) begin
+        mode       = vec[p][122:120];
+        decrypt    = vec[p][112];
+        n          = int'(vec[p][111:96]);
+        key        = vec[p+1];
+        iv         = vec[p+2];
+        counter    = vec[p+3][63:0];
+        for (int b = 0; b < n; b++) put(b, vec[p+4+b]);
+        run(mode, decrypt, n);
+        check($sformatf("ref %s dec=%0d n=%0d BLOCKS_DONE", NAME[mode], decrypt, n), blocks_done, n);
+        for (int b = 0; b < n; b++)
+          check($sformatf("ref %s dec=%0d n=%0d bloco %0d", NAME[mode], decrypt, n, b), get(b), vec[p+4+n+b]);
+        p += 4 + 2*n;
+        ncase++;
+      end
+      $display("modelo de referencia: %0d casos (1, 2 e 256 blocos x 6 modos x cifra/decifra)", ncase);
     end
 
     // 256 blocos aleatorios, cifra + decifra

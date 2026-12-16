@@ -21,3 +21,5 @@ FM_WORK*/
 fm_shell_command*.log
 formality*.log
 syn/results/*.ddc
+formal/diag/
+__pycache__/
