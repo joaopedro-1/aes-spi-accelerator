@@ -1,0 +1,38 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/minisoc_top
+Implementation : i:/WORK/minisoc_top
+Version        : X-2025.06-SP3
+Date           : Thu Dec 17 08:42:22 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification FAILED
+   ATTENTION: No guide_hier_map commands were found in the SVF. It is
+              important to enable guide_hier_map generation in
+              Design Compiler to avoid SVF rejections that can cause
+              aborted/failing points or long run times during verification.
+              In Design Compiler the recommended methodology uses variable
+              hdlin_enable_hier_map and command set_verification_top.
+   ATTENTION: Inconsistency detected in design data with SVF.
+              See Design Consistency Check Summary for details.
+-------------------
+ Reference design: r:/WORK/minisoc_top
+ Implementation design: i:/WORK/minisoc_top
+ 614 Passing compare points
+ 20 Failing compare points (20 matched, 0 unmatched)
+ 0 Aborted compare points
+ 2296 Unverified compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)          94       0       0       0      33     487       0     614
+Failing (not equivalent)       0       0       0       0       0      20       0      20
+Unverified                     0       0       0       0       0    2296       0    2296
+****************************************************************************************
+Info:  Try the analyze_points command to see if Formality can determine potential
+causes, or suggest next steps for a FAILED or INCONCLUSIVE verification.
+See the man page for analyze_points usage and options.
+1

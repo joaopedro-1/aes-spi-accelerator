@@ -1,0 +1,6 @@
+/Tools/synopsys/fm/X-2025.06-SP3/linux64/fm/bin/fm_shell_exec -r /Tools/synopsys/fm/X-2025.06-SP3 -f formal/run_fm_diag.tcl 
+
+Version    = X-2025.06-SP3
+Build      = X-2025.06-SP3-Dev-10190302
+Build date = Oct 13, 2025
+Run date   = Thu Dec 17 08:41:41 2026 -03

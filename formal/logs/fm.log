@@ -21,7 +21,7 @@
 
 Build: 10190302
 Hostname: srv-microeletronica3
-Current time: Wed Dec 16 14:35:30 2026
+Current time: Thu Dec 17 08:37:13 2026
 
 Loading db file '/Tools/synopsys/fm/X-2025.06-SP3/libraries/syn/gtech.db'
 
@@ -137,8 +137,8 @@ Status:  Checking Consistency...
     Info: Completed
 
 Status:  Processing Guide Commands...
-    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.028G, Current time: Wed Dec 16 14:35:33 2026
-    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.067G, Current time: Wed Dec 16 14:35:34 2026
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.028G, Current time: Thu Dec 17 08:37:15 2026
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.067G, Current time: Thu Dec 17 08:37:17 2026
 
 ***************************** Guidance Summary *****************************
                                          Status
@@ -147,20 +147,20 @@ Command                 Accepted   Rejected    Pending Unprocessed     Total
 architecture_netlist:          1          0          0          0          1
 boundary            :          1          0          0          0          1
 boundary_netlist    :          1          0          0          0          1
-change_names        :         17          0          0          0         17
+change_names        :         18          0          0          0         18
 constant            :          1          0          0          0          1
 datapath            :          1          0          0          0          1
 environment         :          6          0          0          0          6
 file_info           :         15          0          0          0         15
 instance_map        :         14          0          0          0         14
-inv_push            :          3          0          0          0          3
+inv_push            :          4          0          0          0          4
 mark                :         30          0          0          0         30
 merge               :          1          0          0          0          1
 replace             :          4          0          0          0          4
 uniquify            :          3          0          0          0          3
 ununiquify          :          1          0          0          0          1
 ----------------------------------------------------------------------------
-Total               :         99          0          0          0         99
+Total               :        101          0          0          0        101
 
 
 Note: No guide_hier_map commands were found in the SVF. It is
@@ -232,9 +232,9 @@ puts "=== FORMALITY: [expr {$ok ? {SUCCEEDED} : {FAILED}}] ==="
 === FORMALITY: SUCCEEDED ===
 exit [expr {$ok ? 0 : 1}]
 
-Maximum memory usage for this session: 1245 MB
-CPU usage for this session: 36.65 seconds ( 0.01 hours )
-Current time: Wed Dec 16 14:36:11 2026
-Elapsed time: 41 seconds ( 0.01 hours )
+Maximum memory usage for this session: 1244 MB
+CPU usage for this session: 39.76 seconds ( 0.01 hours )
+Current time: Thu Dec 17 08:37:56 2026
+Elapsed time: 44 seconds ( 0.01 hours )
 
 Thank you for using Formality (R)!

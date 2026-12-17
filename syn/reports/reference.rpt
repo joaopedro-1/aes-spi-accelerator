@@ -3,7 +3,7 @@
 Report : reference
 Design : minisoc_top
 Version: X-2025.06-SP2
-Date   : Wed Dec 16 14:35:29 2026
+Date   : Thu Dec 17 08:37:11 2026
 ****************************************
 
 Attributes:
@@ -23,17 +23,17 @@ AND2X1_RVT         saed32rvt_tt1p05v25c     2.033152       1     2.033152
 DFFARX1_RVT        saed32rvt_tt1p05v25c     7.116032      28   199.248899 n
 DFFARX2_RVT        saed32rvt_tt1p05v25c     7.624320       1     7.624320 n
 HADDX1_RVT         saed32rvt_tt1p05v25c     3.303872       5    16.519361 r
-INVX0_RVT          saed32rvt_tt1p05v25c     1.270720       4     5.082880
-INVX1_RVT          saed32rvt_tt1p05v25c     1.270720       4     5.082880
-NBUFFX2_RVT        saed32rvt_tt1p05v25c     2.033152       1     2.033152
+INVX0_RVT          saed32rvt_tt1p05v25c     1.270720       5     6.353600
+INVX1_RVT          saed32rvt_tt1p05v25c     1.270720       1     1.270720
+NBUFFX2_RVT        saed32rvt_tt1p05v25c     2.033152       3     6.099456
 OA221X1_RVT        saed32rvt_tt1p05v25c     3.049728       1     3.049728
-XNOR2X1_RVT        saed32rvt_tt1p05v25c     4.320448       7    30.243135
-XOR2X1_RVT         saed32rvt_tt1p05v25c     4.320448       8    34.563583
-XOR3X2_RVT         saed32rvt_tt1p05v25c     7.370176       3    22.110528
-minisoc_aes_top               68644.803292       1  68644.803292  h, n
+XNOR2X1_RVT        saed32rvt_tt1p05v25c     4.320448       8    34.563583
+XOR2X1_RVT         saed32rvt_tt1p05v25c     4.320448       6    25.922688
+XOR3X2_RVT         saed32rvt_tt1p05v25c     7.370176       4    29.480703
+minisoc_aes_top               68590.670617       1  68590.670617  h, n
 minisoc_memory                    0.000000       1      0.000000  b
 minisoc_pll_mock                  0.000000       1      0.000000  b
-minisoc_spi                    7096.463023       1   7096.463023  h, n
+minisoc_spi                    6418.152692       1   6418.152692  h, n
 -----------------------------------------------------------------------------
-Total 15 references                                 76068.857933
+Total 15 references                                 75340.989520
 1

@@ -1,18 +1,19 @@
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 16 14:26 2026
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:35 2026
 ECB  ok (4 blocos em 97 ciclos)
 CBC  ok (4 blocos em 97 ciclos)
 PCBC ok (4 blocos em 97 ciclos)
 CFB  ok (4 blocos em 97 ciclos)
 OFB  ok (4 blocos em 97 ciclos)
 CTR  ok (4 blocos em 97 ciclos)
+modelo de referencia: 36 casos (1, 2 e 256 blocos x 6 modos x cifra/decifra)
 ECB  256 blocos ida e volta ok
 CBC  256 blocos ida e volta ok
 TEST PASSED
-$finish called from file "tb/tb_minisoc_aes_top.sv", line 161.
-$finish at simulation time             12767000
+$finish called from file "tb/tb_minisoc_aes_top.sv", line 190.
+$finish at simulation time             53405000
            V C S   S i m u l a t i o n   R e p o r t 
-Time: 12767000 ps
-CPU Time:      0.370 seconds;       Data structure size:   0.1Mb
-Wed Dec 16 14:26:43 2026
+Time: 53405000 ps
+CPU Time:      0.710 seconds;       Data structure size:   0.3Mb
+Thu Dec 17 08:35:07 2026

@@ -2,7 +2,7 @@
 ****************************************
 check_design summary:
 Version:     X-2025.06-SP2
-Date:        Wed Dec 16 14:33:36 2026
+Date:        Thu Dec 17 08:35:22 2026
 ****************************************
 
                    Name                                            Total
@@ -11,8 +11,8 @@ Inputs/Outputs                                                    264
     Feedthrough (LINT-29)                                         256
     Shorted outputs (LINT-31)                                       8
 
-Cells                                                               8
-    Cells do not drive (LINT-1)                                     8
+Cells                                                               9
+    Cells do not drive (LINT-1)                                     9
 
 Designs                                                             2
     Black box (LINT-55)                                             2
@@ -20,6 +20,7 @@ Designs                                                             2
 
 Warning: In design 'minisoc_spi', cell 'C3259' does not drive any nets. (LINT-1)
 Warning: In design 'minisoc_spi', cell 'C3265' does not drive any nets. (LINT-1)
+Warning: In design 'minisoc_spi', cell 'B_63' does not drive any nets. (LINT-1)
 Warning: In design 'minisoc_aes_top', cell 'C4384' does not drive any nets. (LINT-1)
 Warning: In design 'minisoc_aes_top', cell 'C4393' does not drive any nets. (LINT-1)
 Warning: In design 'minisoc_aes_top', cell 'B_41' does not drive any nets. (LINT-1)

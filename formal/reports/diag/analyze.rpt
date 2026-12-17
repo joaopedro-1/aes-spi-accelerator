@@ -1,0 +1,198 @@
+Found 12 Required Inputs
+--------------------------------
+A required input is one that is designated as required
+for all failing patterns for one or more cpoints and fans out 
+to more failing than passing points.
+This implies that it may be driving downstream logic that is related to
+the failure(s)
+--------------------------------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_0_/\*dff.00\*
+    Fans out to 20 failing and 0 passing points and has
+    logic value '0' for 19 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_1_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_2_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_3_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_4_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_5_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_6_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_1_/\*dff.00\*
+    Fans out to 19 failing and 0 passing points and has
+    logic value '0' for 19 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_1_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_2_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_3_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_4_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_5_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_6_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_4_/\*dff.00\*
+    Fans out to 16 failing and 1 passing points and has
+    logic value '1' for 16 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_4_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_5_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_6_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_5_/\*dff.00\*
+    Fans out to 15 failing and 1 passing points and has
+    logic value '1' for 15 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_5_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_6_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_/\*dff.00\*
+    Fans out to 13 failing and 0 passing points and has
+    logic value '1' for 13 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_7_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_/\*dff.00\*
+    Fans out to 12 failing and 0 passing points and has
+    logic value '1' for 12 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_8_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_/\*dff.00\*
+    Fans out to 11 failing and 0 passing points and has
+    logic value '1' for 11 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_10_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_11_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_12_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_9_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_/\*dff.00\*
+    Fans out to 7 failing and 1 passing points and has
+    logic value '0' for 7 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_13_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_14_/\*dff.00\*
+    Fans out to 6 failing and 1 passing points and has
+    logic value '1' for 5 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_15_/\*dff.00\*
+    Fans out to 5 failing and 0 passing points and has
+    logic value '1' for 4 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_16_/\*dff.00\*
+    Fans out to 4 failing and 0 passing points and has
+    logic value '1' for 3 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+
+-----------
+i:/WORK/minisoc_top/u_aes/ctr_q_reg_17_/\*dff.00\*
+    Fans out to 3 failing and 1 passing points and has
+    logic value '1' for 2 compare point(s):
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_18_
+        i:/WORK/minisoc_top/u_aes/ctr_q_reg_19_
+
+-----------
+--------------------------------
+****************************************************************************************
+Analysis Completed
+1

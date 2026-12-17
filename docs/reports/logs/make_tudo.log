@@ -1,0 +1,2778 @@
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_add_round_key rtl/minisoc_aes/minisoc_aes_add_round_key.sv tb/tb_add_round_key.sv -o lint_simv_tb_add_round_key | tee docs/reports/logs/tb_add_round_key_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:10 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'tb/tb_add_round_key.sv'
+Top Level Modules:
+       tb_add_round_key
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_add_round_key
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_add_round_key ]; then chmod a-x ../lint_simv_tb_add_round_key; fi
+g++  -o ../lint_simv_tb_add_round_key      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_add_round_key.daidir -Wl,-rpath=./lint_simv_tb_add_round_key.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1707977_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_add_round_key up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .710 seconds to compile + .351 seconds to elab + .602 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_aes_subbytes_shiftrows rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_subbytes_shiftrows.sv -o lint_simv_tb_minisoc_aes_subbytes_shiftrows | tee docs/reports/logs/tb_minisoc_aes_subbytes_shiftrows_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:14 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_subbytes_shiftrows.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_subbytes_shiftrows.sv, 89
+  Null statement is used in following verilog source.
+  Source info:       #1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_subbytes_shiftrows.sv, 101
+  Null statement is used in following verilog source.
+  Source info:     x = 8'h00; #1; if (sbox_y !== 8'h63) begin $display("ERRO 
+  sbox(00) = %h", sbox_y); errors++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_subbytes_shiftrows.sv, 102
+  Null statement is used in following verilog source.
+  Source info:     x = 8'h53; #1; if (sbox_y !== 8'hed) begin $display("ERRO 
+  sbox(53) = %h", sbox_y); errors++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_subbytes_shiftrows.sv, 107
+  Null statement is used in following verilog source.
+  Source info:       #1;
+
+Top Level Modules:
+       tb_minisoc_aes_subbytes_shiftrows
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_aes_subbytes_shiftrows
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_aes_subbytes_shiftrows ]; then chmod a-x ../lint_simv_tb_minisoc_aes_subbytes_shiftrows; fi
+g++  -o ../lint_simv_tb_minisoc_aes_subbytes_shiftrows      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_aes_subbytes_shiftrows.daidir -Wl,-rpath=./lint_simv_tb_minisoc_aes_subbytes_shiftrows.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1708908_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_aes_subbytes_shiftrows up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .843 seconds to compile + .350 seconds to elab + .624 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_aes_round rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_round.sv -o lint_simv_tb_minisoc_aes_round | tee docs/reports/logs/tb_minisoc_aes_round_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:18 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_round.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_round.sv, 130
+  Null statement is used in following verilog source.
+  Source info:     #1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_round.sv, 139
+  Null statement is used in following verilog source.
+  Source info:       #1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_round.sv, 151
+  Null statement is used in following verilog source.
+  Source info:       #1;
+
+Top Level Modules:
+       tb_minisoc_aes_round
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+3 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module minisoc_aes_inv_mix_columns
+recompiling module tb_minisoc_aes_round
+All of 3 modules done
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_aes_round ]; then chmod a-x ../lint_simv_tb_minisoc_aes_round; fi
+g++  -o ../lint_simv_tb_minisoc_aes_round      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_aes_round.daidir -Wl,-rpath=./lint_simv_tb_minisoc_aes_round.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1709815_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_aes_round up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .845 seconds to compile + .351 seconds to elab + .622 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_aes_key_exp rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_key_exp.sv -o lint_simv_tb_minisoc_aes_key_exp | tee docs/reports/logs/tb_minisoc_aes_key_exp_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:22 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_key_exp.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_key_exp.sv, 41
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); key = k; start = 1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_key_exp.sv, 42
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); start = 0;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_key_exp.sv, 44
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_key_exp.sv, 54
+  Null statement is used in following verilog source.
+  Source info:     repeat (2) @(negedge clk);
+
+Top Level Modules:
+       tb_minisoc_aes_key_exp
+TimeScale is 1 ns / 1 ps
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 6
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 6
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 6
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 8
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: rnd = 0;
+  Expression: rnd
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 55
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 64
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: rnd = 10;
+  Expression: rnd
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 41
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_key_exp.sv, 42
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_aes_key_exp
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_aes_key_exp ]; then chmod a-x ../lint_simv_tb_minisoc_aes_key_exp; fi
+g++  -o ../lint_simv_tb_minisoc_aes_key_exp      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_aes_key_exp.daidir -Wl,-rpath=./lint_simv_tb_minisoc_aes_key_exp.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1710855_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_aes_key_exp up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .760 seconds to compile + .385 seconds to elab + .625 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_aes_dp rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_dp.sv -o lint_simv_tb_minisoc_aes_dp | tee docs/reports/logs/tb_minisoc_aes_dp_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:25 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_dp.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 49
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); key = k; key_start = 1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 50
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); key_start = 0;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 51
+  Null statement is used in following verilog source.
+  Source info:     wait (key_ready);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 57
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); decrypt = dec; block_in = din; start = 1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 58
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); start = 0;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 60
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 73
+  Null statement is used in following verilog source.
+  Source info:     repeat (2) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 78
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); decrypt = 0; block_in = 
+  128'h3243f6a8885a308d313198a2e0370734; start = 1;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 79
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk); start = 0;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_dp.sv, 82
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+Top Level Modules:
+       tb_minisoc_aes_dp
+TimeScale is 1 ns / 1 ps
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 8
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: key_start = 0;
+  Expression: key_start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 9
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 9
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decrypt = 0;
+  Expression: decrypt
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 74
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 78
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decrypt = 0;
+  Expression: decrypt
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 78
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 79
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 49
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: key_start = 1;
+  Expression: key_start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 50
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: key_start = 0;
+  Expression: key_start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 57
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_dp.sv, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_aes_dp
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_aes_dp ]; then chmod a-x ../lint_simv_tb_minisoc_aes_dp; fi
+g++  -o ../lint_simv_tb_minisoc_aes_dp      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_aes_dp.daidir -Wl,-rpath=./lint_simv_tb_minisoc_aes_dp.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1711815_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_aes_dp up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .904 seconds to compile + .355 seconds to elab + .627 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_spi rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv tb/tb_minisoc_spi.sv -o lint_simv_tb_minisoc_spi | tee docs/reports/logs/tb_minisoc_spi_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:29 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
+
+Lint-[NS] Null statement
+rtl/minisoc_spi/minisoc_spi.sv, 136
+  Null statement is used in following verilog source.
+  Source info:           default: ;   // R, NOP e enderecos livres: escrita 
+  ignorada
+
+Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'tb/tb_minisoc_spi.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 50
+  Null statement is used in following verilog source.
+  Source info:     #(TSCLK/2);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 58
+  Null statement is used in following verilog source.
+  Source info:     #(TSCLK);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 120
+  Null statement is used in following verilog source.
+  Source info:     #(4 * TSCLK);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 148
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 150
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 189
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_spi.sv, 207
+  Null statement is used in following verilog source.
+  Source info:     #5ms;
+
+Top Level Modules:
+       tb_minisoc_spi
+TimeScale is 1 ns / 1 ps
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 0;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 1;
+  Expression: cs_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mosi = 0;
+  Expression: mosi
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 22
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: busy = 0;
+  Expression: busy
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 22
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done = 0;
+  Expression: done
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 22
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: err = 0;
+  Expression: err
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 149
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 161
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: busy = 1;
+  Expression: busy
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 161
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: err = 1;
+  Expression: err
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 176
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: busy = 0;
+  Expression: busy
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 176
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: err = 0;
+  Expression: err
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 176
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done = 1;
+  Expression: done
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 49
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 0;
+  Expression: cs_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 53
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 1;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 55
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 0;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_spi.sv, 57
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 1;
+  Expression: cs_n
+
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_spi
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_spi ]; then chmod a-x ../lint_simv_tb_minisoc_spi; fi
+g++  -o ../lint_simv_tb_minisoc_spi      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_spi.daidir -Wl,-rpath=./lint_simv_tb_minisoc_spi.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1712715_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_spi up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .766 seconds to compile + .565 seconds to elab + .441 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_aes_top rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv rtl/minisoc_mem/minisoc_memory.sv tb/tb_minisoc_aes_top.sv -o lint_simv_tb_minisoc_aes_top | tee docs/reports/logs/tb_minisoc_aes_top_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:32 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_mem/minisoc_memory.sv'
+Parsing design file 'tb/tb_minisoc_aes_top.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 68
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 88
+  Null statement is used in following verilog source.
+  Source info:     while (!done) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 101
+  Null statement is used in following verilog source.
+  Source info:     repeat (3) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 176
+  Null statement is used in following verilog source.
+  Source info:     repeat (10) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 184
+  Null statement is used in following verilog source.
+  Source info:     while (!done) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 185
+  Null statement is used in following verilog source.
+  Source info:     repeat (40) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_top.sv, 194
+  Null statement is used in following verilog source.
+  Source info:     #2ms;
+
+Top Level Modules:
+       tb_minisoc_aes_top
+TimeScale is 1 ns / 1 ps
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 17
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 17
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decrypt = 0;
+  Expression: decrypt
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 26
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sel_aes = 1;
+  Expression: sel_aes
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 26
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ext_we = 0;
+  Expression: ext_we
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 102
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 178
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 3-bit LHS target:
+  Source info: mode = 0;
+  Expression: mode
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 178
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decrypt = 1;
+  Expression: decrypt
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 179
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 180
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 182
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 183
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 65
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sel_aes = 0;
+  Expression: sel_aes
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 67
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ext_we = 1;
+  Expression: ext_we
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 70
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ext_we = 0;
+  Expression: ext_we
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 70
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sel_aes = 1;
+  Expression: sel_aes
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 86
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_aes_top.sv, 87
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_aes_top
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_aes_top ]; then chmod a-x ../lint_simv_tb_minisoc_aes_top; fi
+g++  -o ../lint_simv_tb_minisoc_aes_top      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_aes_top.daidir -Wl,-rpath=./lint_simv_tb_minisoc_aes_top.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1713658_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_aes_top up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .953 seconds to compile + .573 seconds to elab + .453 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps +lint=all,noVCDE -top tb_minisoc_top rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv rtl/minisoc_mem/minisoc_memory.sv rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv rtl/minisoc_top.sv tb/tb_minisoc_top.sv -o lint_simv_tb_minisoc_top | tee docs/reports/logs/tb_minisoc_top_lint.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:37 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_mem/minisoc_memory.sv'
+Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
+
+Lint-[NS] Null statement
+rtl/minisoc_spi/minisoc_spi.sv, 136
+  Null statement is used in following verilog source.
+  Source info:           default: ;   // R, NOP e enderecos livres: escrita 
+  ignorada
+
+Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'rtl/minisoc_top.sv'
+Parsing design file 'tb/tb_minisoc_top.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_top.sv, 33
+  Null statement is used in following verilog source.
+  Source info:     #(TSCLK/2);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_top.sv, 41
+  Null statement is used in following verilog source.
+  Source info:     #(TSCLK);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_top.sv, 59
+  Null statement is used in following verilog source.
+  Source info:       @(negedge mem_clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_top.sv, 114
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_top.sv, 171
+  Null statement is used in following verilog source.
+  Source info:     #20ms;
+
+Top Level Modules:
+       tb_minisoc_top
+TimeScale is 1 ns / 1 ps
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 13
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 13
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 0;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 1;
+  Expression: cs_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mosi = 0;
+  Expression: mosi
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mem_clk = 0;
+  Expression: mem_clk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mem_we = 0;
+  Expression: mem_we
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 115
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 32
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 0;
+  Expression: cs_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 36
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 1;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 38
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sclk = 0;
+  Expression: sclk
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 40
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cs_n = 1;
+  Expression: cs_n
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 60
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mem_we = 1;
+  Expression: mem_we
+
+
+Lint-[WMIA-L] Width mismatch in assignment
+tb/tb_minisoc_top.sv, 62
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: mem_we = 0;
+  Expression: mem_we
+
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_top
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../lint_simv_tb_minisoc_top ]; then chmod a-x ../lint_simv_tb_minisoc_top; fi
+g++  -o ../lint_simv_tb_minisoc_top      -rdynamic  -Wl,-rpath='$ORIGIN'/lint_simv_tb_minisoc_top.daidir -Wl,-rpath=./lint_simv_tb_minisoc_top.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1714589_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../lint_simv_tb_minisoc_top up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .976 seconds to compile + .549 seconds to elab + .448 seconds to link
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_add_round_key rtl/minisoc_aes/minisoc_aes_add_round_key.sv tb/tb_add_round_key.sv -o simv_tb_add_round_key | tee docs/reports/logs/tb_add_round_key_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:40 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'tb/tb_add_round_key.sv'
+Top Level Modules:
+       tb_add_round_key
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_add_round_key
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_add_round_key ]; then chmod a-x ../simv_tb_add_round_key; fi
+g++  -o ../simv_tb_add_round_key      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_add_round_key.daidir -Wl,-rpath=./simv_tb_add_round_key.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1715329_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_add_round_key up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .665 seconds to compile + .347 seconds to elab + .624 seconds to link
+./simv_tb_add_round_key -no_save | tee docs/reports/logs/tb_add_round_key_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:34 2026
+TEST PASSED
+$finish called from file "tb/tb_add_round_key.sv", line 26.
+$finish at simulation time                40000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 40000 ps
+CPU Time:      0.390 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:34:42 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_aes_subbytes_shiftrows rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_subbytes_shiftrows.sv -o simv_tb_minisoc_aes_subbytes_shiftrows | tee docs/reports/logs/tb_minisoc_aes_subbytes_shiftrows_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:44 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_subbytes_shiftrows.sv'
+Top Level Modules:
+       tb_minisoc_aes_subbytes_shiftrows
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_aes_subbytes_shiftrows
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_aes_subbytes_shiftrows ]; then chmod a-x ../simv_tb_minisoc_aes_subbytes_shiftrows; fi
+g++  -o ../simv_tb_minisoc_aes_subbytes_shiftrows      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_aes_subbytes_shiftrows.daidir -Wl,-rpath=./simv_tb_minisoc_aes_subbytes_shiftrows.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1716403_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_aes_subbytes_shiftrows up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .892 seconds to compile + .332 seconds to elab + .618 seconds to link
+./simv_tb_minisoc_aes_subbytes_shiftrows -no_save | tee docs/reports/logs/tb_minisoc_aes_subbytes_shiftrows_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:34 2026
+TEST PASSED
+$finish called from file "tb/tb_minisoc_aes_subbytes_shiftrows.sv", line 116.
+$finish at simulation time               268000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 268000 ps
+CPU Time:      0.380 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:34:46 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_aes_round rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_round.sv -o simv_tb_minisoc_aes_round | tee docs/reports/logs/tb_minisoc_aes_round_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:48 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_round.sv'
+Top Level Modules:
+       tb_minisoc_aes_round
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+3 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module minisoc_aes_inv_mix_columns
+recompiling module tb_minisoc_aes_round
+All of 3 modules done
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_aes_round ]; then chmod a-x ../simv_tb_minisoc_aes_round; fi
+g++  -o ../simv_tb_minisoc_aes_round      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_aes_round.daidir -Wl,-rpath=./simv_tb_minisoc_aes_round.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1717445_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_aes_round up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .843 seconds to compile + .352 seconds to elab + .616 seconds to link
+./simv_tb_minisoc_aes_round -no_save | tee docs/reports/logs/tb_minisoc_aes_round_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:34 2026
+TEST PASSED
+$finish called from file "tb/tb_minisoc_aes_round.sv", line 159.
+$finish at simulation time                21000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 21000 ps
+CPU Time:      0.350 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:34:51 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_aes_key_exp rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_key_exp.sv -o simv_tb_minisoc_aes_key_exp | tee docs/reports/logs/tb_minisoc_aes_key_exp_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:52 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_key_exp.sv'
+Top Level Modules:
+       tb_minisoc_aes_key_exp
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_aes_key_exp
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_aes_key_exp ]; then chmod a-x ../simv_tb_minisoc_aes_key_exp; fi
+g++  -o ../simv_tb_minisoc_aes_key_exp      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_aes_key_exp.daidir -Wl,-rpath=./simv_tb_minisoc_aes_key_exp.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1718351_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_aes_key_exp up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .732 seconds to compile + .340 seconds to elab + .609 seconds to link
+./simv_tb_minisoc_aes_key_exp -no_save | tee docs/reports/logs/tb_minisoc_aes_key_exp_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:34 2026
+TEST PASSED
+$finish called from file "tb/tb_minisoc_aes_key_exp.sv", line 69.
+$finish at simulation time               271000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 271000 ps
+CPU Time:      0.340 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:34:55 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_aes_dp rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv tb/tb_minisoc_aes_dp.sv -o simv_tb_minisoc_aes_dp | tee docs/reports/logs/tb_minisoc_aes_dp_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:34:56 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'tb/tb_minisoc_aes_dp.sv'
+Top Level Modules:
+       tb_minisoc_aes_dp
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_aes_dp
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_aes_dp ]; then chmod a-x ../simv_tb_minisoc_aes_dp; fi
+g++  -o ../simv_tb_minisoc_aes_dp      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_aes_dp.daidir -Wl,-rpath=./simv_tb_minisoc_aes_dp.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1719213_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_aes_dp up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .898 seconds to compile + .348 seconds to elab + .626 seconds to link
+./simv_tb_minisoc_aes_dp -no_save | tee docs/reports/logs/tb_minisoc_aes_dp_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:34 2026
+TEST PASSED
+$finish called from file "tb/tb_minisoc_aes_dp.sv", line 113.
+$finish at simulation time             18220000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 18220000 ps
+CPU Time:      0.410 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:34:59 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_spi rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv tb/tb_minisoc_spi.sv -o simv_tb_minisoc_spi | tee docs/reports/logs/tb_minisoc_spi_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:35:00 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
+Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'tb/tb_minisoc_spi.sv'
+Top Level Modules:
+       tb_minisoc_spi
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module tb_minisoc_spi
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_spi ]; then chmod a-x ../simv_tb_minisoc_spi; fi
+g++  -o ../simv_tb_minisoc_spi      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_spi.daidir -Wl,-rpath=./simv_tb_minisoc_spi.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1719959_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_spi up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .758 seconds to compile + .566 seconds to elab + .453 seconds to link
+./simv_tb_minisoc_spi -no_save | tee docs/reports/logs/tb_minisoc_spi_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:35 2026
+PLL /1: locked depois de 2 leituras, periodo 0.500 ns
+PLL /2: locked depois de 2 leituras, periodo 1.000 ns
+PLL /4: locked depois de 2 leituras, periodo 2.000 ns
+PLL /8: locked depois de 2 leituras, periodo 4.000 ns
+TEST PASSED
+$finish called from file "tb/tb_minisoc_spi.sv", line 203.
+$finish at simulation time            287934250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 287934250 ps
+CPU Time:      0.510 seconds;       Data structure size:   0.0Mb
+Thu Dec 17 08:35:03 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_aes_top rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv rtl/minisoc_mem/minisoc_memory.sv tb/tb_minisoc_aes_top.sv -o simv_tb_minisoc_aes_top | tee docs/reports/logs/tb_minisoc_aes_top_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:35:05 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_mem/minisoc_memory.sv'
+Parsing design file 'tb/tb_minisoc_aes_top.sv'
+Top Level Modules:
+       tb_minisoc_aes_top
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_aes_top
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_aes_top ]; then chmod a-x ../simv_tb_minisoc_aes_top; fi
+g++  -o ../simv_tb_minisoc_aes_top      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_aes_top.daidir -Wl,-rpath=./simv_tb_minisoc_aes_top.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1721112_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_aes_top up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .949 seconds to compile + .571 seconds to elab + .402 seconds to link
+./simv_tb_minisoc_aes_top -no_save | tee docs/reports/logs/tb_minisoc_aes_top_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:35 2026
+ECB  ok (4 blocos em 97 ciclos)
+CBC  ok (4 blocos em 97 ciclos)
+PCBC ok (4 blocos em 97 ciclos)
+CFB  ok (4 blocos em 97 ciclos)
+OFB  ok (4 blocos em 97 ciclos)
+CTR  ok (4 blocos em 97 ciclos)
+modelo de referencia: 36 casos (1, 2 e 256 blocos x 6 modos x cifra/decifra)
+ECB  256 blocos ida e volta ok
+CBC  256 blocos ida e volta ok
+TEST PASSED
+$finish called from file "tb/tb_minisoc_aes_top.sv", line 190.
+$finish at simulation time             53405000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 53405000 ps
+CPU Time:      0.710 seconds;       Data structure size:   0.3Mb
+Thu Dec 17 08:35:07 2026
+vcs -full64 -sverilog -timescale=1ns/1ps -top tb_minisoc_top rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_dp.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv rtl/minisoc_mem/minisoc_memory.sv rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv rtl/minisoc_top.sv tb/tb_minisoc_top.sv -o simv_tb_minisoc_top | tee docs/reports/logs/tb_minisoc_top_compile.log
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Thu Dec 17 08:35:09 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_mem/minisoc_memory.sv'
+Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
+Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'rtl/minisoc_top.sv'
+Parsing design file 'tb/tb_minisoc_top.sv'
+Top Level Modules:
+       tb_minisoc_top
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+2 modules and 0 UDP read.
+recompiling module minisoc_aes_mix_columns
+recompiling module tb_minisoc_top
+Both modules done.
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+make[1]: Entering directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_tb_minisoc_top ]; then chmod a-x ../simv_tb_minisoc_top; fi
+g++  -o ../simv_tb_minisoc_top      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_tb_minisoc_top.daidir -Wl,-rpath=./simv_tb_minisoc_top.daidir -Wl,-rpath=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib -L/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1722284_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv_tb_minisoc_top up to date
+make[1]: Leaving directory '/home/joao.silva/projetos/aes-spi-accelerator/csrc'
+CPU time: .996 seconds to compile + .580 seconds to elab + .461 seconds to link
+./simv_tb_minisoc_top -no_save | tee docs/reports/logs/tb_minisoc_top_sim.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:35 2026
+CBC ok
+CTR ok
+ECB 256 blocos ok
+TEST PASSED
+$finish called from file "tb/tb_minisoc_top.sv", line 167.
+$finish at simulation time            268892600
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 268892600 ps
+CPU Time:      0.560 seconds;       Data structure size:   0.1Mb
+Thu Dec 17 08:35:12 2026
+>> FLUXO OK
+dc_shell -f syn/run_dc.tcl | tee syn/logs/dc.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid this.
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version X-2025.06-SP2 for linux64 - Aug 27, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+Current time:       Thu Dec 17 08:35:19 2026
+Hostname:           srv-microeletronica3
+CPU Model:          INTEL(R) XEON(R) GOLD 6526Y
+CPU Details:        Cores = 1 : Sockets = 1 : Cache Size = 38400 KB : Freq = 2.80 GHz
+OS:                 Linux 4.18.0-553.132.1.el8_10.x86_64
+RAM:                251 GB (Free   2 GB)
+Swap:                15 GB (Free  15 GB)
+Work Filesystem:    /home mounted to /dev/sda1
+Tmp Filesystem:     / mounted to /dev/sdb2
+Work Disk:          3724 GB (Free 2628 GB)
+Tmp Disk:            99 GB (Free  76 GB)
+
+CPU Load: 2793%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+# Sintese baseline do minisoc_top (semana 8). Rodar da raiz: make syn
+#   dc_shell -f syn/run_dc.tcl  (SYS_PERIOD opcional: -x "set SYS_PERIOD 2.0")
+source syn/files.tcl
+saed32rvt_tt1p05v25c.db
+if {![info exists SYS_PERIOD]} { set SYS_PERIOD 4.0 }
+4.0
+set_app_var search_path    [concat . $LIB_DIR $search_path]
+. /Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm . /Tools/synopsys/syn/X-2025.06-SP2/libraries/syn /Tools/synopsys/syn/X-2025.06-SP2/dw/syn_ver /Tools/synopsys/syn/X-2025.06-SP2/dw/sim_ver
+set_app_var target_library $LIB_NAME
+saed32rvt_tt1p05v25c.db
+set_app_var link_library   [list * $LIB_NAME]
+* saed32rvt_tt1p05v25c.db
+set_svf syn/results/$TOP.svf                      ;# guia para o Formality (semana 9)
+1
+define_design_lib WORK -path ./WORK
+1
+if {![analyze -format sverilog $RTL_FILES]} { puts "ERRO: analyze"; exit 1 }
+Running PRESTO HDLC
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_sbox.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_inv_sbox.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_sub_bytes.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_shift_rows.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_mix_columns.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_add_round_key.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_key_exp.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_dp.sv
+Compiling source file ./rtl/minisoc_aes/minisoc_aes_top.sv
+Compiling source file ./rtl/minisoc_spi/minisoc_spi.sv
+Compiling source file ./syn/bb/minisoc_bb.sv
+Compiling source file ./rtl/minisoc_top.sv
+Presto compilation completed successfully.
+Loading db file '/Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db'
+elaborate $TOP
+Loading db file '/Tools/synopsys/syn/X-2025.06-SP2/libraries/syn/gtech.db'
+Loading db file '/Tools/synopsys/syn/X-2025.06-SP2/libraries/syn/standard.sldb'
+  Loading link library 'saed32rvt_tt1p05v25c'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+
+Inferred memory devices in process in routine 'minisoc_top' in file
+	 ./rtl/minisoc_top.sv'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|    sys_rst_q_reg    | Flip-flop |   4   |  Y  | N  | None  | Async | N  |  54  |
+|   start_tgl_q_reg   | Flip-flop |   1   |  N  | N  | None  | Async | N  |  67  |
+|  start_sync_q_reg   | Flip-flop |   3   |  Y  | N  | None  | Async | N  |  73  |
+|  blocks_gray_q_reg  | Flip-flop |   9   |  Y  | N  | None  | Async | N  | 106  |
+|   flag_sync_q_reg   | Flip-flop |   3   |  Y  | N  | None  | Async | N  | 111  |
+|   gray_sync_q_reg   | Flip-flop |   9   |  Y  | N  | None  | Async | N  | 111  |
+==================================================================================
+Presto compilation completed successfully. (minisoc_top)
+Module: minisoc_top, Ports: 82, Input: 49, Output: 33, Inout: 0
+Module: minisoc_top, Registers: 29, Async set/reset: 29, Sync set/reset: 0
+Information: Module minisoc_top report end. (ELAB-965)
+Elaborated 1 design.
+Current design is now 'minisoc_top'.
+Information: Building the design 'minisoc_spi'. (HDL-193)
+
+Statistics for case statements in always block in file
+	'./rtl/minisoc_spi/minisoc_spi.sv'
+============================================================
+|    Line    |  full/ parallel  |      block location      |
+============================================================
+|    124     |    auto/auto     | always block at line 108 |
+|    146     |    auto/auto     | always block at line 144 |
+============================================================
+
+Inferred memory devices in process in routine 'minisoc_spi' in file
+	 ./rtl/minisoc_spi/minisoc_spi.sv'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|    bit_cnt_q_reg    | Flip-flop |   6   |  Y  | N  | None  | Async | N  |  51  |
+|     shift_q_reg     | Flip-flop |  39   |  Y  | N  | None  | Async | N  |  51  |
+|   frame_tgl_q_reg   | Flip-flop |   1   |  N  | N  | None  | Async | N  |  62  |
+|     frame_q_reg     | Flip-flop |  39   |  Y  | N  | None  | Async | N  |  62  |
+|     miso_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  77  |
+|   tgl_sync_q_reg    | Flip-flop |   3   |  Y  | N  | None  | Async | N  |  88  |
+|   sys_ctrl_q_reg    | Flip-flop |   4   |  Y  | N  | None  | Async | N  | 108  |
+|      key_q_reg      | Flip-flop |  128  |  Y  | N  | None  | Async | N  | 108  |
+|      iv_q_reg       | Flip-flop |  128  |  Y  | N  | None  | Async | N  | 108  |
+|    cnt_hi_q_reg     | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 108  |
+|    cnt_lo_q_reg     | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 108  |
+|  num_blocks_q_reg   | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 108  |
+|     mode_q_reg      | Flip-flop |   3   |  Y  | N  | None  | Async | N  | 108  |
+|    decrypt_q_reg    | Flip-flop |   1   |  N  | N  | None  | Async | N  | 108  |
+|     start_q_reg     | Flip-flop |   1   |  N  | N  | None  | Async | N  | 108  |
+|     rdata_q_reg     | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 161  |
+==================================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+| minisoc_spi/147  |   4    |   64    |      2       |
+======================================================
+Presto compilation completed successfully. (minisoc_spi)
+Module: minisoc_spi, Ports: 380, Input: 18, Output: 362, Inout: 0
+Module: minisoc_spi, Registers: 482, Async set/reset: 482, Sync set/reset: 0
+Information: Module minisoc_spi report end. (ELAB-965)
+Information: Building the design 'minisoc_pll_mock'. (HDL-193)
+Presto compilation completed successfully. (minisoc_pll_mock)
+Module: minisoc_pll_mock, Ports: 7, Input: 5, Output: 2, Inout: 0
+Module: minisoc_pll_mock, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_pll_mock report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_top'. (HDL-193)
+
+Statistics for case statements in always block in file
+	'./rtl/minisoc_aes/minisoc_aes_top.sv'
+============================================================
+|    Line    |  full/ parallel  |      block location      |
+============================================================
+|     76     |    auto/auto     | always block at line 75  |
+|     85     |    auto/auto     | always block at line 84  |
+|     93     |    auto/auto     | always block at line 92  |
+|    118     |    auto/auto     | always block at line 109 |
+============================================================
+
+Inferred memory devices in process in routine 'minisoc_aes_top' in file
+	 ./rtl/minisoc_aes/minisoc_aes_top.sv'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|      cnt_q_reg      | Flip-flop |   3   |  Y  | N  | None  | Async | N  | 109  |
+|     state_q_reg     | Flip-flop |   3   |  Y  | N  | None  | Async | N  | 109  |
+|     busy_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  | 109  |
+|     done_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  | 109  |
+|      err_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  | 109  |
+|      idx_q_reg      | Flip-flop |   9   |  Y  | N  | None  | Async | N  | 109  |
+|      ctr_q_reg      | Flip-flop |  64   |  Y  | N  | None  | None  | N  | 162  |
+|     mode_q_reg      | Flip-flop |   3   |  Y  | N  | None  | None  | N  | 162  |
+|      dec_q_reg      | Flip-flop |   1   |  N  | N  | None  | None  | N  | 162  |
+|     nblk_q_reg      | Flip-flop |   9   |  Y  | N  | None  | None  | N  | 162  |
+|      ch_q_reg       | Flip-flop |  128  |  Y  | N  | None  | None  | N  | 162  |
+|      iv_q_reg       | Flip-flop |  128  |  Y  | N  | None  | None  | N  | 162  |
+|      blk_q_reg      | Flip-flop |  128  |  Y  | N  | None  | None  | N  | 162  |
+|      out_q_reg      | Flip-flop |  128  |  Y  | N  | None  | None  | N  | 162  |
+==================================================================================
+Presto compilation completed successfully. (minisoc_aes_top)
+Module: minisoc_aes_top, Ports: 446, Input: 391, Output: 55, Inout: 0
+Module: minisoc_aes_top, Registers: 607, Async set/reset: 18, Sync set/reset: 0
+Information: Module minisoc_aes_top report end. (ELAB-965)
+Information: Building the design 'minisoc_memory'. (HDL-193)
+Presto compilation completed successfully. (minisoc_memory)
+Module: minisoc_memory, Ports: 153, Input: 89, Output: 64, Inout: 0
+Module: minisoc_memory, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_memory report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_key_exp'. (HDL-193)
+Warning:  ./rtl/minisoc_aes/minisoc_aes_key_exp.sv:76: signed to unsigned conversion occurs. (VER-318)
+Warning:  ./rtl/minisoc_aes/minisoc_aes_key_exp.sv:82: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process in routine 'minisoc_aes_key_exp' in file
+	 ./rtl/minisoc_aes/minisoc_aes_key_exp.sv'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|     ready_q_reg     | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+|      cnt_q_reg      | Flip-flop |   4   |  Y  | N  | None  | Async | N  |  44  |
+|     rcon_q_reg      | Flip-flop |   6   |  Y  | N  | Async | Async | N  |  44  |
+|     busy_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+|     last_q_reg      | Flip-flop |  128  |  Y  | N  | None  | None  | N  |  68  |
+|      rk_q_reg       | Flip-flop | 1408  |  Y  | N  | None  | None  | N  |  73  |
+==================================================================================
+Presto compilation completed successfully. (minisoc_aes_key_exp)
+Module: minisoc_aes_key_exp, Ports: 264, Input: 135, Output: 129, Inout: 0
+Module: minisoc_aes_key_exp, Registers: 1550, Async set/reset: 14, Sync set/reset: 0
+Information: Module minisoc_aes_key_exp report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_dp'. (HDL-193)
+
+Inferred memory devices in process in routine 'minisoc_aes_dp' in file
+	 ./rtl/minisoc_aes/minisoc_aes_dp.sv'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|     done_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  51  |
+|      rnd_q_reg      | Flip-flop |   4   |  Y  | N  | None  | Async | N  |  51  |
+|      dec_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  51  |
+|     busy_q_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  51  |
+|     state_q_reg     | Flip-flop |  128  |  Y  | N  | None  | None  | N  |  70  |
+==================================================================================
+Presto compilation completed successfully. (minisoc_aes_dp)
+Module: minisoc_aes_dp, Ports: 394, Input: 260, Output: 134, Inout: 0
+Module: minisoc_aes_dp, Registers: 135, Async set/reset: 7, Sync set/reset: 0
+Information: Module minisoc_aes_dp report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_sbox'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_sbox)
+Module: minisoc_aes_sbox, Ports: 16, Input: 8, Output: 8, Inout: 0
+Module: minisoc_aes_sbox, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_sbox report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_sub_bytes'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_sub_bytes)
+Module: minisoc_aes_sub_bytes, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_sub_bytes, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_sub_bytes report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_shift_rows'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_shift_rows)
+Module: minisoc_aes_shift_rows, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_shift_rows, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_shift_rows report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_mix_columns'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_mix_columns)
+Module: minisoc_aes_mix_columns, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_mix_columns, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_mix_columns report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_inv_shift_rows'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_inv_shift_rows)
+Module: minisoc_aes_inv_shift_rows, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_inv_shift_rows, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_inv_shift_rows report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_inv_sub_bytes'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_inv_sub_bytes)
+Module: minisoc_aes_inv_sub_bytes, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_inv_sub_bytes, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_inv_sub_bytes report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_inv_mix_columns'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_inv_mix_columns)
+Module: minisoc_aes_inv_mix_columns, Ports: 256, Input: 128, Output: 128, Inout: 0
+Module: minisoc_aes_inv_mix_columns, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_inv_mix_columns report end. (ELAB-965)
+Information: Building the design 'minisoc_aes_inv_sbox'. (HDL-193)
+Presto compilation completed successfully. (minisoc_aes_inv_sbox)
+Module: minisoc_aes_inv_sbox, Ports: 16, Input: 8, Output: 8, Inout: 0
+Module: minisoc_aes_inv_sbox, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module minisoc_aes_inv_sbox report end. (ELAB-965)
+1
+current_design $TOP
+Current design is 'minisoc_top'.
+{minisoc_top}
+if {![link]} { puts "ERRO: link"; exit 1 }
+
+  Linking design 'minisoc_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (15 designs)              /home/joao.silva/projetos/aes-spi-accelerator/minisoc_top.db, etc
+  saed32rvt_tt1p05v25c (library) /Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db
+
+Information: Summary of messages issued during linking: (LINK-1806)
+No messages were issued during linking.
+set_dont_touch [get_cells {u_pll u_mem}]          ;# caixas-pretas
+1
+check_design > syn/reports/check_design.rpt
+source syn/minisoc_top.sdc
+1
+check_timing > syn/reports/check_timing.rpt
+compile_ultra -no_autoungroup
+Loading db file '/Tools/synopsys/syn/X-2025.06-SP2/libraries/syn/dw_foundation.sldb'
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Performing leakage power optimization. (PWR-850)
+CPU Load: 47%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+Alib files are up-to-date.
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | X-2025.06-DWBB_202506.2 |     *     |
+| Licensed DW Building Blocks        | X-2025.06-DWBB_202506.2 |     *     |
+============================================================================
+
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler WLM                                                               |
+| Command Line | compile_ultra -no_autoungroup                                                     |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 77919                                  |
+| Number of User Hierarchies                              | 47                                     |
+| Sequential Cell Count                                   | 2803                                   |
+| Macro Count                                             | 0                                      |
+| Pad Count                                               | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 5                                      |
+| Number of VT Class                                      | 1                                      |
+| Number of Clocks                                        | 4                                      |
+| Number of Dont Touch Cells                              | 229                                    |
+| Number of Dont Touch Nets                               | 0                                      |
+| Number of Size Only Cells                               | 2                                      |
+| Design with Target Library Subset (with clock_path)     | false  (false )                        |
+| Design with UPF Data                                    | false                                  |
+====================================================================================================
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 273 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+Information: Uniquified 20 instances of design 'minisoc_aes_sbox'. (OPT-1056)
+Information: Uniquified 2 instances of design 'minisoc_aes_mix_columns'. (OPT-1056)
+Information: Uniquified 16 instances of design 'minisoc_aes_inv_sbox'. (OPT-1056)
+  Simplifying Design 'minisoc_top'
+
+Loaded alib file './alib-52/saed32rvt_tt1p05v25c.db.alib'
+CPU Load: 47%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'minisoc_aes_key_exp'
+Information: Added key list 'DesignWare' to design 'minisoc_aes_key_exp'. (DDB-72)
+  Processing 'minisoc_aes_top'
+Information: Added key list 'DesignWare' to design 'minisoc_aes_top'. (DDB-72)
+ Implement Synthetic for 'minisoc_aes_top'.
+  Processing 'minisoc_spi'
+Information: Added key list 'DesignWare' to design 'minisoc_spi'. (DDB-72)
+ Implement Synthetic for 'minisoc_spi'.
+  Processing 'minisoc_aes_dp'
+Information: Added key list 'DesignWare' to design 'minisoc_aes_dp'. (DDB-72)
+  Processing 'minisoc_aes_inv_sbox_0'
+  Processing 'minisoc_aes_sub_bytes'
+  Processing 'minisoc_aes_mix_columns_0'
+  Processing 'minisoc_top'
+  Processing 'minisoc_aes_inv_mix_columns'
+  Processing 'minisoc_aes_inv_sub_bytes'
+  Processing 'minisoc_aes_sbox_0'
+  Processing 'minisoc_aes_inv_shift_rows'
+  Processing 'minisoc_aes_shift_rows'
+CPU Load: 47%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt1p05v25c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Complementing port 'busy_o' in design 'minisoc_aes_top'.
+	 The new name of the port is 'busy_o_BAR'. (OPT-319)
+Information: Complementing port 'mem_addr_o[1]' in design 'minisoc_aes_top'.
+	 The new name of the port is 'mem_addr_o[1]_BAR'. (OPT-319)
+Information: Complementing port 'mem_addr_o[0]' in design 'minisoc_aes_top'.
+	 The new name of the port is 'mem_addr_o[0]_BAR'. (OPT-319)
+Information: Complementing port 'decrypt_i' in design 'minisoc_aes_dp'.
+	 The new name of the port is 'decrypt_i_BAR'. (OPT-319)
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+  Mapping Optimization (Phase 2)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:01:02  103199.0      2.93    1167.3     859.3                           22825617408.0000
+    0:01:03  103151.7      2.93    1177.2     851.7                           22819819520.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Isolate Ports
+  -----------------------
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:01:12   74959.3      2.47     387.7    2357.1                           7154337280.0000
+    0:01:13   75042.4      1.58     370.5    2355.0                           7189049344.0000
+    0:01:13   75042.4      1.58     370.5    2355.0                           7189049344.0000
+    0:01:14   75034.5      1.57     371.5    2421.5                           7189709312.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+    0:01:15   75023.3      1.59     371.6    2419.6                           7189873152.0000
+    0:01:16   75003.7      1.83     374.1    2419.6                           7188179968.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:01:20   74872.6      1.80     154.5    2372.5                           7118991872.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:21   74887.1      1.65     319.9    2250.5                           7121929728.0000
+    0:01:21   74887.1      1.65     319.9    2250.5                           7121929728.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75221.8      1.09     127.7    2376.5                           7189219328.0000
+    0:01:24   75233.2      1.09     135.5    2378.4                           7193718272.0000
+    0:01:24   75234.0      1.09     125.4    2543.6                           7192803840.0000
+    0:01:25   75232.2      1.09     116.5    2543.6                           7192618496.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+
+
+  Beginning Design Rule Fixing  (max_transition)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+    0:01:27   75695.8      1.07     116.1      11.3 u_aes/u_key_exp/gen_sbox[0].u_sbox/data_i[0] 7301410816.0000
+    0:01:27   75860.5      1.07     116.1       0.0                           7325564928.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:35   75378.1      0.99     117.4       0.0                           7121735680.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:37   75341.0      0.99     117.1       0.0                           7098557952.0000
+CPU Load: 76%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+Loading db file '/Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'minisoc_top' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'u_aes/u_dp/clk': 2309 load(s), 1 driver(s)
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated black box outputs. (PWR-428)
+CPU Load: 78%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
+Information: Total number of MV cells in the design.
+----------------------------------------------------------------------------------------------------
+ MV Cells                                           Total Number                                   
+----------------------------------------------------------------------------------------------------
+ Level Shifter:                                     0                                             
+ Enable Level Shifter:                              0                                             
+ Isolation Cell:                                    0                                             
+ Retention Cell:                                    0                                             
+ Retention Clamp Cell:                              0                                             
+ Switch Cell:                                       0                                             
+ Always-On Cell:                                    0                                             
+ Repeater Cell:                                     0                                             
+
+----------------------------------------------------------------------------------------------------
+Unmapped MV Cells 
+----------------------------------------------------------------------------------------------------
+0 Isolation Cells are unmapped 
+0 Retention Clamp Cells are unmapped 
+----------------------------------------------------------------------------------------------------
+1
+change_names -rules verilog -hierarchy
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[7]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[6]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[5]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[4]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[3]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[2]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[1]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_top, net 'blocks_done_o[0]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[127]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[126]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[125]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[124]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[123]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[122]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[121]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[120]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[119]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[118]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[117]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[116]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[115]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[114]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[113]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[112]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[111]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[110]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[109]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[108]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[107]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[106]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[105]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[104]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[103]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[102]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[101]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[100]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[99]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[98]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[97]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[96]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[95]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[94]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[93]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[92]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[91]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[90]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[89]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[88]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[87]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[86]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[85]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[84]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[83]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[82]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[81]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[80]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[79]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[78]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[77]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[76]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[75]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[74]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[73]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[72]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[71]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[70]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[69]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[68]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[67]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[66]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[65]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[64]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[63]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[62]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[61]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[60]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[59]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[58]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[57]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[56]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[55]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[54]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[53]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[52]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[51]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[50]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[49]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[48]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[47]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[46]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[45]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[44]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[43]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[42]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[41]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[40]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[39]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[38]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[37]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[36]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[35]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[34]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[33]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[32]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[31]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[30]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[29]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[28]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[27]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[26]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[25]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[24]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[23]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[22]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[21]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[20]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[19]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[18]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[17]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[16]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[15]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[14]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[13]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[12]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[11]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[10]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[9]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[8]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[7]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[6]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[5]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[4]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[3]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[2]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[1]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_shift_rows, net 'state_i[0]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[127]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[126]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[125]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[124]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[123]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[122]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[121]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[120]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[119]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[118]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[117]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[116]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[115]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[114]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[113]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[112]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[111]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[110]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[109]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[108]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[107]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[106]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[105]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[104]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[103]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[102]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[101]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[100]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[99]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[98]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[97]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[96]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[95]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[94]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[93]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[92]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[91]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[90]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[89]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[88]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[87]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[86]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[85]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[84]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[83]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[82]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[81]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[80]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[79]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[78]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[77]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[76]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[75]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[74]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[73]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[72]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[71]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[70]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[69]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[68]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[67]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[66]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[65]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[64]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[63]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[62]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[61]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[60]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[59]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[58]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[57]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[56]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[55]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[54]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[53]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[52]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[51]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[50]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[49]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[48]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[47]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[46]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[45]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[44]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[43]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[42]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[41]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[40]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[39]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[38]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[37]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[36]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[35]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[34]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[33]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[32]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[31]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[30]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[29]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[28]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[27]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[26]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[25]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[24]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[23]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[22]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[21]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[20]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[19]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[18]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[17]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[16]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[15]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[14]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[13]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[12]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[11]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[10]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[9]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[8]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[7]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[6]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[5]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[4]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[3]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[2]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[1]' is connecting multiple ports. (UCN-1)
+Warning: In the design minisoc_aes_inv_shift_rows, net 'state_i[0]' is connecting multiple ports. (UCN-1)
+1
+write -format verilog -hierarchy -output syn/results/${TOP}_netlist.v
+Writing verilog file '/home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top_netlist.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+write -format ddc     -hierarchy -output syn/results/$TOP.ddc
+Writing ddc file 'syn/results/minisoc_top.ddc'.
+1
+write_sdc syn/results/$TOP.sdc
+1
+set_svf -off
+1
+report_qor                                        > syn/reports/qor.rpt
+report_area -hierarchy -nosplit                   > syn/reports/area.rpt
+report_timing -max_paths 10 -nosplit              > syn/reports/timing.rpt
+foreach c {clk sys_clk spi_sclk mem_clk} {
+  report_timing -group $c -nosplit                > syn/reports/timing_$c.rpt
+}
+report_constraint -all_violators -nosplit         > syn/reports/violators.rpt
+report_power -hierarchy -nosplit                  > syn/reports/power.rpt
+report_reference -nosplit                         > syn/reports/reference.rpt
+set f [open syn/reports/resumo.txt w]
+file14
+puts $f "sys_clk_period_ns=$SYS_PERIOD lib=$LIB_NAME"
+puts $f "flip_flops=[sizeof_collection [all_registers -edge_triggered]]"
+puts $f "latches=[sizeof_collection [all_registers -level_sensitive]]"
+close $f
+exit
+
+Memory usage for this session 375 Mbytes.
+Memory usage for this session including child processes 375 Mbytes.
+CPU usage for this session 115 seconds ( 0.03 hours ).
+Elapsed time for this session 118 seconds ( 0.03 hours ).
+
+Thank you...
+fm_shell -f formal/run_fm.tcl | tee formal/logs/fm.log
+
+                                 Formality (R)
+
+               Version X-2025.06-SP3 for linux64 - Oct 13, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Build: 10190302
+Hostname: srv-microeletronica3
+Current time: Thu Dec 17 08:37:13 2026
+
+Loading db file '/Tools/synopsys/fm/X-2025.06-SP3/libraries/syn/gtech.db'
+
+Script: formal/run_fm.tcl
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+# Equivalencia RTL x netlist do DC (semana 9). Rodar da raiz depois do make syn: make fm
+source syn/files.tcl
+saed32rvt_tt1p05v25c.db
+set_app_var search_path [concat . $LIB_DIR $search_path]
+. /Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm
+set_svf syn/results/$TOP.svf                      ;# transformacoes feitas pelo DC
+SVF set to '/home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top.svf'.
+1
+read_db $LIB_DIR/$LIB_NAME
+Loading db file '/Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db'
+1
+# referencia: o mesmo RTL que entrou na sintese. PLL e memoria sao caixa-preta dos
+# dois lados: as portas delas viram pontos de comparacao.
+read_sverilog -r $RTL_FILES
+No target library specified, default is WORK
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_dp.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_top.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_spi/minisoc_spi.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/syn/bb/minisoc_bb.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_top.sv'
+Current container set to 'r'
+1
+set_black_box r:/WORK/minisoc_pll_mock
+Set black box on 'r:/WORK/minisoc_pll_mock'
+1
+set_black_box r:/WORK/minisoc_memory
+Set black box on 'r:/WORK/minisoc_memory'
+1
+set_top r:/WORK/$TOP
+Setting top design to 'r:/WORK/minisoc_top'
+Status:   Elaborating design minisoc_top   ...  
+Status:   Elaborating design minisoc_spi   ...  
+Status:   Elaborating design minisoc_pll_mock   ...  
+Status:   Elaborating design minisoc_aes_top   ...  
+Status:   Elaborating design minisoc_aes_key_exp   ...  
+Status:   Elaborating design minisoc_aes_sbox   ...  
+Status:   Elaborating design minisoc_aes_dp   ...  
+Status:   Elaborating design minisoc_aes_sub_bytes   ...  
+Status:   Elaborating design minisoc_aes_shift_rows   ...  
+Status:   Elaborating design minisoc_aes_mix_columns   ...  
+Status:   Elaborating design minisoc_aes_inv_shift_rows   ...  
+Status:   Elaborating design minisoc_aes_inv_sub_bytes   ...  
+Status:   Elaborating design minisoc_aes_inv_sbox   ...  
+Status:   Elaborating design minisoc_aes_inv_mix_columns   ...  
+Status:   Elaborating design minisoc_memory   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/minisoc_top'
+Reference design set to 'r:/WORK/minisoc_top'
+1
+# implementacao: netlist mapeado
+read_verilog -i syn/results/${TOP}_netlist.v
+No target library specified, default is WORK
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top_netlist.v'
+Current container set to 'i'
+1
+set_black_box i:/WORK/minisoc_pll_mock
+Set black box on 'i:/WORK/minisoc_pll_mock'
+1
+set_black_box i:/WORK/minisoc_memory
+Set black box on 'i:/WORK/minisoc_memory'
+1
+set_top i:/WORK/$TOP
+Setting top design to 'i:/WORK/minisoc_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/minisoc_top'
+Implementation design set to 'i:/WORK/minisoc_top'
+1
+match
+Reference design is 'r:/WORK/minisoc_top'
+Implementation design is 'i:/WORK/minisoc_top'
+Status:  Checking designs...
+    Warning: Design r:/WORK/minisoc_pll_mock is a black box and there are cells referencing it (FM-160)
+    Warning: Design r:/WORK/minisoc_memory is a black box and there are cells referencing it (FM-160)
+    Warning: Design i:/WORK/minisoc_pll_mock is a black box and there are cells referencing it (FM-160)
+    Warning: Design i:/WORK/minisoc_memory is a black box and there are cells referencing it (FM-160)
+    Warning: 0 (1) undriven nets found in reference (implementation) design; see formality.log for list (FM-399)
+    Warning: 2 (2) black-box references found in reference (implementation) design; see formality.log for list (FM-182)
+Status:  Building verification models...
+Status:  Checking Consistency...
+    Info: Design(ref) vs SVF ...
+    Info: Completed
+
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.028G, Current time: Thu Dec 17 08:37:15 2026
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.067G, Current time: Thu Dec 17 08:37:17 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+architecture_netlist:          1          0          0          0          1
+boundary            :          1          0          0          0          1
+boundary_netlist    :          1          0          0          0          1
+change_names        :         18          0          0          0         18
+constant            :          1          0          0          0          1
+datapath            :          1          0          0          0          1
+environment         :          6          0          0          0          6
+file_info           :         15          0          0          0         15
+instance_map        :         14          0          0          0         14
+inv_push            :          4          0          0          0          4
+mark                :         30          0          0          0         30
+merge               :          1          0          0          0          1
+replace             :          4          0          0          0          4
+uniquify            :          3          0          0          0          3
+ununiquify          :          1          0          0          0          1
+----------------------------------------------------------------------------
+Total               :        101          0          0          0        101
+
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top.svf
+
+SVF files produced:
+  /home/joao.silva/projetos/aes-spi-accelerator/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 2930 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 115 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 12(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+1
+report_unmatched_points           > formal/reports/unmatched.rpt
+set ok [verify]
+Reference design is 'r:/WORK/minisoc_top'
+Implementation design is 'i:/WORK/minisoc_top'
+    
+*********************************** Matching Results ***********************************    
+ 2930 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 115 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 12(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+Status:  Verifying...
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/minisoc_top
+ Implementation design: i:/WORK/minisoc_top
+ 2930 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)          94       0       0       0      33    2803       0    2930
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+report_status                     > formal/reports/status.rpt
+report_failing_points             > formal/reports/failing.rpt
+report_unverified_points          > formal/reports/unverified.rpt
+report_aborted_points             > formal/reports/aborted.rpt
+report_svf_operation -status rejected > formal/reports/svf_rejected.rpt
+report_black_boxes                > formal/reports/black_boxes.rpt
+puts "=== FORMALITY: [expr {$ok ? {SUCCEEDED} : {FAILED}}] ==="
+=== FORMALITY: SUCCEEDED ===
+exit [expr {$ok ? 0 : 1}]
+
+Maximum memory usage for this session: 1244 MB
+CPU usage for this session: 39.76 seconds ( 0.01 hours )
+Current time: Thu Dec 17 08:37:56 2026
+Elapsed time: 44 seconds ( 0.01 hours )
+
+Thank you for using Formality (R)!
+>> TUDO OK: simulacao, sintese e Formality

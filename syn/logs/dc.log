@@ -31,19 +31,19 @@ Please use '-no_save' simv switch to avoid this.
             Inclusivity and Diversity" (Refer to article 000036315 at
                         https://solvnetplus.synopsys.com)
 Initializing...
-Current time:       Wed Dec 16 14:33:33 2026
+Current time:       Thu Dec 17 08:35:19 2026
 Hostname:           srv-microeletronica3
 CPU Model:          INTEL(R) XEON(R) GOLD 6526Y
 CPU Details:        Cores = 1 : Sockets = 1 : Cache Size = 38400 KB : Freq = 2.80 GHz
 OS:                 Linux 4.18.0-553.132.1.el8_10.x86_64
-RAM:                251 GB (Free   1 GB)
+RAM:                251 GB (Free   2 GB)
 Swap:                15 GB (Free  15 GB)
 Work Filesystem:    /home mounted to /dev/sda1
 Tmp Filesystem:     / mounted to /dev/sdb2
-Work Disk:          3724 GB (Free 2660 GB)
-Tmp Disk:            99 GB (Free  77 GB)
+Work Disk:          3724 GB (Free 2628 GB)
+Tmp Disk:            99 GB (Free  76 GB)
 
-CPU Load: 3183%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+CPU Load: 2793%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 # Sintese baseline do minisoc_top (semana 8). Rodar da raiz: make syn
 #   dc_shell -f syn/run_dc.tcl  (SYS_PERIOD opcional: -x "set SYS_PERIOD 2.0")
 source syn/files.tcl
@@ -111,8 +111,8 @@ Statistics for case statements in always block in file
 ============================================================
 |    Line    |  full/ parallel  |      block location      |
 ============================================================
-|    122     |    auto/auto     | always block at line 108 |
-|    144     |    auto/auto     | always block at line 142 |
+|    124     |    auto/auto     | always block at line 108 |
+|    146     |    auto/auto     | always block at line 144 |
 ============================================================
 
 Inferred memory devices in process in routine 'minisoc_spi' in file
@@ -135,13 +135,13 @@ Inferred memory devices in process in routine 'minisoc_spi' in file
 |     mode_q_reg      | Flip-flop |   3   |  Y  | N  | None  | Async | N  | 108  |
 |    decrypt_q_reg    | Flip-flop |   1   |  N  | N  | None  | Async | N  | 108  |
 |     start_q_reg     | Flip-flop |   1   |  N  | N  | None  | Async | N  | 108  |
-|     rdata_q_reg     | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 159  |
+|     rdata_q_reg     | Flip-flop |  32   |  Y  | N  | None  | Async | N  | 161  |
 ==================================================================================
 Statistics for MUX_OPs
 ======================================================
 | block name/line  | Inputs | Outputs | # sel inputs |
 ======================================================
-| minisoc_spi/145  |   4    |   64    |      2       |
+| minisoc_spi/147  |   4    |   64    |      2       |
 ======================================================
 Presto compilation completed successfully. (minisoc_spi)
 Module: minisoc_spi, Ports: 380, Input: 18, Output: 362, Inout: 0
@@ -295,7 +295,7 @@ compile_ultra -no_autoungroup
 Loading db file '/Tools/synopsys/syn/X-2025.06-SP2/libraries/syn/dw_foundation.sldb'
 Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
 Information: Performing leakage power optimization. (PWR-850)
-CPU Load: 50%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+CPU Load: 47%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 Alib files are up-to-date.
 Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
 Information: Evaluating DesignWare library utilization. (UISN-27)
@@ -316,7 +316,7 @@ Information: Evaluating DesignWare library utilization. (UISN-27)
 | Design Information                                      | Value                                  |
 ====================================================================================================
 | Number of Scenarios                                     | 0                                      |
-| Leaf Cell Count                                         | 77914                                  |
+| Leaf Cell Count                                         | 77919                                  |
 | Number of User Hierarchies                              | 47                                     |
 | Sequential Cell Count                                   | 2803                                   |
 | Macro Count                                             | 0                                      |
@@ -325,7 +325,7 @@ Information: Evaluating DesignWare library utilization. (UISN-27)
 | Number of Path Groups                                   | 5                                      |
 | Number of VT Class                                      | 1                                      |
 | Number of Clocks                                        | 4                                      |
-| Number of Dont Touch Cells                              | 228                                    |
+| Number of Dont Touch Cells                              | 229                                    |
 | Number of Dont Touch Nets                               | 0                                      |
 | Number of Size Only Cells                               | 2                                      |
 | Design with Target Library Subset (with clock_path)     | false  (false )                        |
@@ -333,7 +333,7 @@ Information: Evaluating DesignWare library utilization. (UISN-27)
 ====================================================================================================
 Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
 
-Information: There are 272 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+Information: There are 273 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
 
 Information: Uniquified 20 instances of design 'minisoc_aes_sbox'. (OPT-1056)
 Information: Uniquified 2 instances of design 'minisoc_aes_mix_columns'. (OPT-1056)
@@ -341,7 +341,7 @@ Information: Uniquified 16 instances of design 'minisoc_aes_inv_sbox'. (OPT-1056
   Simplifying Design 'minisoc_top'
 
 Loaded alib file './alib-52/saed32rvt_tt1p05v25c.db.alib'
-CPU Load: 51%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+CPU Load: 47%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 Information: State dependent leakage is now switched from on to off.
 
   Beginning Pass 1 Mapping
@@ -352,8 +352,8 @@ Information: Added key list 'DesignWare' to design 'minisoc_aes_key_exp'. (DDB-7
 Information: Added key list 'DesignWare' to design 'minisoc_aes_top'. (DDB-72)
  Implement Synthetic for 'minisoc_aes_top'.
   Processing 'minisoc_spi'
- Implement Synthetic for 'minisoc_spi'.
 Information: Added key list 'DesignWare' to design 'minisoc_spi'. (DDB-72)
+ Implement Synthetic for 'minisoc_spi'.
   Processing 'minisoc_aes_dp'
 Information: Added key list 'DesignWare' to design 'minisoc_aes_dp'. (DDB-72)
   Processing 'minisoc_aes_inv_sbox_0'
@@ -365,7 +365,7 @@ Information: Added key list 'DesignWare' to design 'minisoc_aes_dp'. (DDB-72)
   Processing 'minisoc_aes_sbox_0'
   Processing 'minisoc_aes_inv_shift_rows'
   Processing 'minisoc_aes_shift_rows'
-CPU Load: 56%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+CPU Load: 47%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 
   Updating timing information
 Information: Updating design information... (UID-85)
@@ -397,8 +397,8 @@ Threshold voltage group cell usage:
    ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
     TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
   --------- --------- --------- --------- --------- ------------------------- ---------
-    0:01:06  104761.5      3.18    1164.2     693.3                           22643623936.0000
-    0:01:07  104722.8      3.18    1226.8     701.3                           22641055744.0000
+    0:01:02  103199.0      2.93    1167.3     859.3                           22825617408.0000
+    0:01:03  103151.7      2.93    1177.2     851.7                           22819819520.0000
 
 Threshold voltage group cell usage:
 >> saed32cell_svt 100.00%
@@ -456,36 +456,35 @@ Threshold voltage group cell usage:
 
   Beginning Delay Optimization
   ----------------------------
-    0:01:17   75726.3      2.67     586.3    2085.1                           7296059392.0000
-    0:01:17   76023.6      1.65     247.6    2063.1                           7345916416.0000
-    0:01:17   76023.6      1.65     247.6    2063.1                           7345916416.0000
-    0:01:18   76021.6      1.64     220.2    2267.5                           7348137984.0000
+    0:01:12   74959.3      2.47     387.7    2357.1                           7154337280.0000
+    0:01:13   75042.4      1.58     370.5    2355.0                           7189049344.0000
+    0:01:13   75042.4      1.58     370.5    2355.0                           7189049344.0000
+    0:01:14   75034.5      1.57     371.5    2421.5                           7189709312.0000
 
 Threshold voltage group cell usage:
 >> saed32cell_svt 100.00%
-    0:01:20   76011.2      1.64     220.2    2265.6                           7348464128.0000
-    0:01:21   76008.4      1.64     220.3    2266.2                           7348156928.0000
+    0:01:15   75023.3      1.59     371.6    2419.6                           7189873152.0000
+    0:01:16   75003.7      1.83     374.1    2419.6                           7188179968.0000
 
   Beginning WLM Backend Optimization
   --------------------------------------
-    0:01:25   75703.7      1.61     111.2    2230.3                           7256080896.0000
-    0:01:25   75692.5      1.61     110.0    2221.9                           7249831424.0000
-    0:01:25   75670.4      1.42     106.0    2221.9                           7232762368.0000
-    0:01:25   75670.4      1.42     106.0    2221.9                           7232762368.0000
-    0:01:25   75670.4      1.42     106.0    2221.9                           7232762368.0000
-    0:01:25   75670.4      1.42     106.0    2221.9                           7232762368.0000
-    0:01:26   75695.0      1.42     156.7    2062.2                           7241820672.0000
-    0:01:26   75695.0      1.42     156.7    2062.2                           7241820672.0000
-    0:01:28   75956.3      1.17     140.6    2063.2                           7300980224.0000
-    0:01:28   75956.3      1.17     140.6    2063.2                           7300980224.0000
-    0:01:28   75956.3      1.17     140.6    2063.2                           7300980224.0000
-    0:01:28   75958.8      1.14      96.5    2063.2                           7301196800.0000
-    0:01:28   75950.4      1.14      96.3    2063.2                           7297468928.0000
-    0:01:28   75954.0      1.14      95.8    2063.2                           7298223104.0000
-    0:01:28   75952.0      1.14      95.4    2063.2                           7297709568.0000
-    0:01:28   75954.0      1.14      95.3    2063.2                           7298223104.0000
-    0:01:28   75954.0      1.14      95.3    2063.2                           7298223104.0000
-    0:01:29   75954.0      1.14      95.3    2063.2                           7298223104.0000
+    0:01:20   74872.6      1.80     154.5    2372.5                           7118991872.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:20   74855.3      1.65     151.0    2372.5                           7104961024.0000
+    0:01:21   74887.1      1.65     319.9    2250.5                           7121929728.0000
+    0:01:21   74887.1      1.65     319.9    2250.5                           7121929728.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75216.0      1.09     165.1    2376.5                           7189783040.0000
+    0:01:24   75221.8      1.09     127.7    2376.5                           7189219328.0000
+    0:01:24   75233.2      1.09     135.5    2378.4                           7193718272.0000
+    0:01:24   75234.0      1.09     125.4    2543.6                           7192803840.0000
+    0:01:25   75232.2      1.09     116.5    2543.6                           7192618496.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
 
 
   Beginning Design Rule Fixing  (max_transition)  (max_capacitance)
@@ -495,41 +494,39 @@ Threshold voltage group cell usage:
    ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
     TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
   --------- --------- --------- --------- --------- ------------------------- ---------
-    0:01:29   75954.0      1.14      95.3    2063.2                           7298223104.0000
+    0:01:25   75236.0      1.09     116.3    2557.5                           7193589760.0000
   Global Optimization (Phase 32)
   Global Optimization (Phase 33)
   Global Optimization (Phase 34)
-    0:01:31   76580.2      1.12      94.3       5.2 u_aes/ctr_q_reg[63]/D     7442759680.0000
-    0:01:31   76643.2      1.12      89.0       2.4 u_aes/u_key_exp/gen_sbox[2].u_sbox/data_i[1] 7454492160.0000
-    0:01:32   76702.2      1.12      89.0       0.0                           7468265984.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:34   76397.0      1.12      97.1      11.5                           7268340736.0000
+    0:01:27   75695.8      1.07     116.1      11.3 u_aes/u_key_exp/gen_sbox[0].u_sbox/data_i[0] 7301410816.0000
+    0:01:27   75860.5      1.07     116.1       0.0                           7325564928.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75668.8      1.07     117.1       0.0                           7183747584.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
 
                                   TOTAL                                                
    ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
     TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
   --------- --------- --------- --------- --------- ------------------------- ---------
-    0:01:35   76397.0      1.12      97.1      11.5                           7268340736.0000
-    0:01:37   76354.8      1.12     101.7      15.8                           7244241408.0000
-    0:01:37   76354.8      1.12     101.7      15.8                           7244241408.0000
-    0:01:38   76354.8      1.12     101.7      15.8                           7244241408.0000
-    0:01:40   76092.2      1.12      98.2      15.8                           7219912192.0000
-    0:01:41   76131.1      1.08      96.9       0.0                           7229261312.0000
-    0:01:41   76131.1      1.08      96.9       0.0                           7229261312.0000
-    0:01:41   76132.9      1.07      96.9       0.0                           7229800960.0000
-    0:01:41   76132.9      1.07      96.8       0.0                           7229800960.0000
-    0:01:41   76132.9      1.07      96.8       0.0                           7229800960.0000
-    0:01:41   76132.9      1.07      96.8       0.0                           7229800960.0000
-    0:01:41   76132.9      1.07      96.8       0.0                           7229800960.0000
-    0:01:41   76132.4      1.07      96.8       0.0                           7229480448.0000
-    0:01:41   76132.4      1.07      96.8       0.0                           7229480448.0000
-    0:01:41   76132.4      1.07      96.8       0.0                           7229480448.0000
-    0:01:42   76068.9      1.07      96.7       9.2                           7205277696.0000
-CPU Load: 45%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+    0:01:30   75670.6      0.99     117.0       0.0                           7184287232.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:33   75564.1      0.99     117.5       0.0                           7135407104.0000
+    0:01:35   75378.1      0.99     117.4       0.0                           7121735680.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:36   75363.6      0.99     117.1       0.0                           7112750080.0000
+    0:01:37   75341.0      0.99     117.1       0.0                           7098557952.0000
+CPU Load: 76%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 Loading db file '/Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db'
 
 
@@ -543,7 +540,7 @@ Warning: Design 'minisoc_top' contains 1 high-fanout nets. A fanout number of 10
 Information: State dependent leakage is now switched from off to on.
 Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
 Warning: Design has unannotated black box outputs. (PWR-428)
-CPU Load: 45%, Ram Free: 1 GB, Swap Free: 15 GB, Work Disk Free: 2660 GB, Tmp Disk Free: 77 GB
+CPU Load: 78%, Ram Free: 2 GB, Swap Free: 15 GB, Work Disk Free: 2628 GB, Tmp Disk Free: 76 GB
 Information: Total number of MV cells in the design.
 ----------------------------------------------------------------------------------------------------
  MV Cells                                           Total Number                                   
@@ -860,7 +857,7 @@ exit
 
 Memory usage for this session 375 Mbytes.
 Memory usage for this session including child processes 375 Mbytes.
-CPU usage for this session 118 seconds ( 0.03 hours ).
-Elapsed time for this session 121 seconds ( 0.03 hours ).
+CPU usage for this session 115 seconds ( 0.03 hours ).
+Elapsed time for this session 118 seconds ( 0.03 hours ).
 
 Thank you...

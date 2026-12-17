@@ -98,6 +98,8 @@ Information: Changed wire load model for '*SUB_UNS_OP_6_6_6' from '(none)' to 'F
 Information: Changed wire load model for 'DW01_inc_width6' from '(none)' to 'ForQA'. (OPT-170)
 Information: Changed wire load model for '*ADD_UNS_OP_6_1_6' from '(none)' to 'ForQA'. (OPT-170)
 Information: Changed wire load model for 'DW01_cmp2_width6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*LEQ_UNS_OP_6_4_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_cmp2_width6' from '(none)' to 'ForQA'. (OPT-170)
 Information: Changed wire load model for '*LT_UNS_OP_6_6_1' from '(none)' to 'ForQA'. (OPT-170)
 Information: Changed wire load model for 'DW01_cmp2_width6' from '(none)' to 'ForQA'. (OPT-170)
 Information: Changed wire load model for '*LT_UNS_OP_6_6_1' from '(none)' to 'ForQA'. (OPT-170)

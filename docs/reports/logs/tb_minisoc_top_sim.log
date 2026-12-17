@@ -1,6 +1,6 @@
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 16 14:26 2026
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Dec 17 08:35 2026
 CBC ok
 CTR ok
 ECB 256 blocos ok
@@ -9,5 +9,5 @@ $finish called from file "tb/tb_minisoc_top.sv", line 167.
 $finish at simulation time            268892600
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 268892600 ps
-CPU Time:      0.600 seconds;       Data structure size:   0.1Mb
-Wed Dec 16 14:26:48 2026
+CPU Time:      0.560 seconds;       Data structure size:   0.1Mb
+Thu Dec 17 08:35:12 2026

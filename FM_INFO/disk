@@ -1,0 +1,10 @@
+Directory = /home/joao.silva/projetos/aes-spi-accelerator
+Total     = 3725 GB
+Available = 2629 GB
+Used      = 1096 GB (30%)
+
+Directory = /tmp
+Total     = 100 GB
+Available = 77 GB
+Used      = 23 GB (23%)
+

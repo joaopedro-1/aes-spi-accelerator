@@ -1,0 +1,291 @@
+
+                                 Formality (R)
+
+               Version X-2025.06-SP3 for linux64 - Oct 13, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Build: 10190302
+Hostname: srv-microeletronica3
+Current time: Thu Dec 17 08:41:41 2026
+
+Loading db file '/Tools/synopsys/fm/X-2025.06-SP3/libraries/syn/gtech.db'
+
+Script: formal/run_fm_diag.tcl
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+# Exercicio de diagnostico (semana 9): o mesmo fluxo do run_fm.tcl, mas a referencia
+# usa uma copia do minisoc_aes_top com um erro de proposito (contador do CTR soma 2).
+# O netlist continua o da sintese. Esperado: FAILED, com os pontos ctr_q como falhos.
+# Rodar da raiz: make fm-diag (o Makefile gera formal/diag/minisoc_aes_top.sv)
+source syn/files.tcl
+saed32rvt_tt1p05v25c.db
+set idx [lsearch -exact $RTL_FILES rtl/minisoc_aes/minisoc_aes_top.sv]
+11
+set RTL_FILES [lreplace $RTL_FILES $idx $idx formal/diag/minisoc_aes_top.sv]
+rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv rtl/minisoc_aes/minisoc_aes_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_dp.sv formal/diag/minisoc_aes_top.sv rtl/minisoc_spi/minisoc_spi.sv syn/bb/minisoc_bb.sv rtl/minisoc_top.sv
+set R formal/reports/diag
+formal/reports/diag
+set_app_var search_path [concat . $LIB_DIR $search_path]
+. /Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm
+set_svf syn/results/$TOP.svf
+SVF set to '/home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top.svf'.
+1
+read_db $LIB_DIR/$LIB_NAME
+Loading db file '/Tools/PDK/SAED32/EDK_Digital/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db'
+1
+read_sverilog -r $RTL_FILES
+No target library specified, default is WORK
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_aes/minisoc_aes_dp.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/formal/diag/minisoc_aes_top.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_spi/minisoc_spi.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/syn/bb/minisoc_bb.sv'
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/rtl/minisoc_top.sv'
+Current container set to 'r'
+1
+set_black_box r:/WORK/minisoc_pll_mock
+Set black box on 'r:/WORK/minisoc_pll_mock'
+1
+set_black_box r:/WORK/minisoc_memory
+Set black box on 'r:/WORK/minisoc_memory'
+1
+set_top r:/WORK/$TOP
+Setting top design to 'r:/WORK/minisoc_top'
+Status:   Elaborating design minisoc_top   ...  
+Status:   Elaborating design minisoc_spi   ...  
+Status:   Elaborating design minisoc_pll_mock   ...  
+Status:   Elaborating design minisoc_aes_top   ...  
+Status:   Elaborating design minisoc_aes_key_exp   ...  
+Status:   Elaborating design minisoc_aes_sbox   ...  
+Status:   Elaborating design minisoc_aes_dp   ...  
+Status:   Elaborating design minisoc_aes_sub_bytes   ...  
+Status:   Elaborating design minisoc_aes_shift_rows   ...  
+Status:   Elaborating design minisoc_aes_mix_columns   ...  
+Status:   Elaborating design minisoc_aes_inv_shift_rows   ...  
+Status:   Elaborating design minisoc_aes_inv_sub_bytes   ...  
+Status:   Elaborating design minisoc_aes_inv_sbox   ...  
+Status:   Elaborating design minisoc_aes_inv_mix_columns   ...  
+Status:   Elaborating design minisoc_memory   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/minisoc_top'
+Reference design set to 'r:/WORK/minisoc_top'
+1
+read_verilog -i syn/results/${TOP}_netlist.v
+No target library specified, default is WORK
+Loading verilog file '/home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top_netlist.v'
+Current container set to 'i'
+1
+set_black_box i:/WORK/minisoc_pll_mock
+Set black box on 'i:/WORK/minisoc_pll_mock'
+1
+set_black_box i:/WORK/minisoc_memory
+Set black box on 'i:/WORK/minisoc_memory'
+1
+set_top i:/WORK/$TOP
+Setting top design to 'i:/WORK/minisoc_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/minisoc_top'
+Implementation design set to 'i:/WORK/minisoc_top'
+1
+match
+Reference design is 'r:/WORK/minisoc_top'
+Implementation design is 'i:/WORK/minisoc_top'
+Status:  Checking designs...
+    Warning: Design r:/WORK/minisoc_pll_mock is a black box and there are cells referencing it (FM-160)
+    Warning: Design r:/WORK/minisoc_memory is a black box and there are cells referencing it (FM-160)
+    Warning: Design i:/WORK/minisoc_pll_mock is a black box and there are cells referencing it (FM-160)
+    Warning: Design i:/WORK/minisoc_memory is a black box and there are cells referencing it (FM-160)
+    Warning: 0 (1) undriven nets found in reference (implementation) design; see formality.log for list (FM-399)
+    Warning: 2 (2) black-box references found in reference (implementation) design; see formality.log for list (FM-182)
+Status:  Building verification models...
+Status:  Checking Consistency...
+    Info: Design(ref) vs SVF ...
+    Warning: Inconsistency found between Formality Design Files and Synthesis guide files information. (FM-622)
+    
+	SVF-DESIGN: Files with checksum difference: 1
+		Reference Design File: /home/joao.silva/projetos/aes-spi-accelerator/formal/diag/minisoc_aes_top.sv
+		Guide File Info Path: ./rtl/minisoc_aes/minisoc_aes_top.sv
+
+    Info: Completed
+
+    
+******************** DESIGN CONSISTENCY CHECK SUMMARY ********************
+1 FM-622 message produced.
+Please check the transcript for details.
+*************************************************************************
+
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.028G, Current time: Thu Dec 17 08:41:44 2026
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.067G, Current time: Thu Dec 17 08:41:45 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+architecture_netlist:          1          0          0          0          1
+boundary            :          1          0          0          0          1
+boundary_netlist    :          1          0          0          0          1
+change_names        :         17          1          0          0         18
+constant            :          1          0          0          0          1
+datapath            :          1          0          0          0          1
+environment         :          6          0          0          0          6
+file_info           :         15          0          0          0         15
+instance_map        :         14          0          0          0         14
+inv_push            :          4          0          0          0          4
+mark                :         30          0          0          0         30
+merge               :          1          0          0          0          1
+replace             :          4          0          0          0          4
+uniquify            :          3          0          0          0          3
+ununiquify          :          1          0          0          0          1
+----------------------------------------------------------------------------
+Total               :        100          1          0          0        101
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/joao.silva/projetos/aes-spi-accelerator/syn/results/minisoc_top.svf
+
+SVF files produced:
+  /home/joao.silva/projetos/aes-spi-accelerator/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 2930 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 115 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 12(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+1
+set ok [verify]
+Reference design is 'r:/WORK/minisoc_top'
+Implementation design is 'i:/WORK/minisoc_top'
+    
+*********************************** Matching Results ***********************************    
+ 2930 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 115 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 12(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+Status:  Verifying...
+    Compare point u_aes/ctr_q_reg_0_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_1_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_2_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_3_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_4_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_5_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_6_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_7_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_8_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_9_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_10_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_11_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_12_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_13_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_14_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_15_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_16_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_17_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_18_ failed (is not equivalent)
+    Compare point u_aes/ctr_q_reg_19_ failed (is not equivalent)
+. 20F/0A/614P/2296U (21% Verification completed) 12/17/26 08:42 1244MB/  37sec (36.0 hrs until timeout)
+
+
+********************************* Verification Results *********************************
+Verification FAILED
+   ATTENTION: No guide_hier_map commands were found in the SVF. It is
+              important to enable guide_hier_map generation in
+              Design Compiler to avoid SVF rejections that can cause
+              aborted/failing points or long run times during verification.
+              In Design Compiler the recommended methodology uses variable
+              hdlin_enable_hier_map and command set_verification_top.
+   ATTENTION: Inconsistency detected in design data with SVF.
+              See Design Consistency Check Summary for details.
+-------------------
+ Reference design: r:/WORK/minisoc_top
+ Implementation design: i:/WORK/minisoc_top
+ 614 Passing compare points
+ 20 Failing compare points (20 matched, 0 unmatched)
+ 0 Aborted compare points
+ 2296 Unverified compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)          94       0       0       0      33     487       0     614
+Failing (not equivalent)       0       0       0       0       0      20       0      20
+Unverified                     0       0       0       0       0    2296       0    2296
+****************************************************************************************
+Info:  Try the analyze_points command to see if Formality can determine potential
+causes, or suggest next steps for a FAILED or INCONCLUSIVE verification.
+See the man page for analyze_points usage and options.
+0
+report_status                       > $R/status.rpt
+report_failing_points               > $R/failing.rpt
+analyze_points -failing             > $R/analyze.rpt
+puts "=== DIAGNOSTICO: verify [expr {$ok ? {SUCCEEDED (o erro nao foi visto!)} : {FAILED, como esperado}}] ==="
+=== DIAGNOSTICO: verify FAILED, como esperado ===
+exit [expr {$ok ? 1 : 0}]
+
+Maximum memory usage for this session: 1244 MB
+CPU usage for this session: 37.57 seconds ( 0.01 hours )
+Current time: Thu Dec 17 08:42:22 2026
+Elapsed time: 42 seconds ( 0.01 hours )
+
+Thank you for using Formality (R)!
