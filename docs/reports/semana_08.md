@@ -22,19 +22,22 @@
 
 | Métrica | Valor |
 |---|---|
-| Área de células / total (com rede) | 76.069 / 106.424 µm² |
-| Células folha | 28.937 (26.134 combinacionais, 2.803 sequenciais) |
+| Área de células / total (com rede) | 75.341 / 105.565 µm² |
+| Células folha | 28.496 (25.693 combinacionais, 2.803 flip-flops) |
 | Flip-flops / latches | 2.803 / 0 |
-| Slack `sys_clk` (4 ns, 250 MHz) | +0,02 ns, 0 caminhos violados |
-| Slack `clk` (0,5 ns, 2 GHz) | −1,07 ns, 394 caminhos violados (TNS −96,75 ns) |
+| Slack `sys_clk` (4 ns, 250 MHz) | +0,07 ns, 0 caminhos violados |
+| Slack `clk` (0,5 ns, 2 GHz) | −0,99 ns, 394 caminhos violados (TNS −117,12 ns) |
 | Slack `spi_sclk` (40 ns) | +7,86 ns |
 | `mem_clk` | sem caminhos (só chega na memória, que é caixa-preta) |
 | Hold | sem violação |
-| Regras elétricas | 1 max capacitance (`u_aes/n95`, 10,1 fF para 8 fF) |
+| Regras elétricas | sem violação de max capacitance/transition |
 | Potência total | 292 mW (dinâmica 285 mW, fuga 6,9 mW) |
 | Tempo de compilação | 105 s |
 
-Área por bloco (células):
+Números da rodada de 17/12, depois da revisão (trava de configuração com BUSY no SPI). A rodada de 16/12
+tinha dado `sys_clk` +0,02 ns, `clk` −1,07 ns, 106.424 µm² e 1 max capacitance em `u_aes/n95`.
+
+Área por bloco (células, rodada de 16/12):
 
 | Bloco | Área (µm²) | % |
 |---|---|---|

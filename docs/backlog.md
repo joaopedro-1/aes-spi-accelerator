@@ -18,7 +18,6 @@
 
 ## Pendências
 
-- Timing do `clk` a 2 GHz: mux de leitura do status no SPI (−1,07 ns). Plano: registrar o mux antes do `rdata_q`.
-- `sys_clk`: folga de 0,02 ns em 250 MHz no incremento de 64 bits do CTR. Plano: dividir o somador.
-- 1 violação de max capacitance (`u_aes/n95`).
+- Timing do `clk` a 2 GHz: mux de leitura do status no SPI (−0,99 ns). Plano: registrar o mux antes do `rdata_q`.
+- `sys_clk`: folga de 0,07 ns em 250 MHz no incremento de 64 bits do CTR. Plano: dividir o somador.
 - Confirmar com o instrutor: formato da resposta da leitura SPI (dado alinhado ao campo DATA, bits 31:0).

@@ -52,10 +52,15 @@ síntese correta. Script `formal/run_fm_diag.tcl`, relatórios em `formal/report
 Esperado: `Verification FAILED`, com os flip-flops `u_aes/ctr_q_reg[*]` como pontos falhos (o bit 0 deixa de
 mudar e os outros recebem outra soma). O `analyze_points -failing` aponta a lógica do incremento como causa.
 
-Resultado: preencher com `formal/reports/diag/status.rpt` e `failing.rpt`:
+Resultado (17/12, `formal/reports/diag/`):
 
 | Item | Valor |
 |---|---|
-| Resultado | |
-| Pontos falhos | |
-| Quais registradores | |
+| Resultado | `Verification FAILED`, como esperado (`make fm-diag` sai com 0) |
+| Pontos | 614 passando, 20 falhos, 2296 não verificados |
+| Quais registradores | `u_aes/ctr_q_reg_0_` a `ctr_q_reg_19_` (todos DFF do contador do CTR) |
+| Causa apontada pelo `analyze_points` | entrada `ctr_q_reg_0_`: alimenta os 20 pontos falhos e nenhum que passa |
+
+Os 2296 não verificados não são outro problema: o Formality para depois de achar 20 pontos falhos (limite
+padrão `verification_failing_point_limit`) e deixa o resto sem verificar. Os 20 que ele achou são todos do `ctr_q`,
+que é exatamente onde o erro foi colocado. Com o RTL correto, o mesmo fluxo dá `SUCCEEDED` com 2930 pontos.

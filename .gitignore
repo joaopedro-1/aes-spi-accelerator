@@ -23,3 +23,5 @@ formality*.log
 syn/results/*.ddc
 formal/diag/
 __pycache__/
+command.log
+saidas*.tar.gz
