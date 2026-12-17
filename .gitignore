@@ -16,7 +16,8 @@ work/
 command.log
 simv_*
 lint_simv*
-*.daidir/WORK/
+*.daidir/
+WORK/
 FM_WORK*/
 fm_shell_command*.log
 formality*.log
@@ -25,3 +26,5 @@ formal/diag/
 __pycache__/
 command.log
 saidas*.tar.gz
+FM_INFO/
+formality_svf/
